@@ -4406,7 +4406,9 @@
       "emptyInput": "请输入文字或添加附件。",
       "unavailable": "暂时无法修正当前任务：{{reason}}",
       "failed": "修正未能应用",
-      "reason": { "cancelled": "任务已停止" },
+      "reason": {
+        "cancelled": "任务已停止"
+      },
       "user": "用户修正",
       "submitting": "正在提交",
       "accepted": "已接收，等待下一步",
@@ -4418,7 +4420,16 @@
       "retry": "重试同步",
       "resolvePrevious": "上一条修正状态待确认，请先重试原文本。"
     },
-    "outputTruncated": "模型已达到输出上限，当前回答不完整。请让模型继续回答，或提高输出上限。"
+    "outputTruncated": "模型已达到输出上限，当前回答不完整。请让模型继续回答，或提高输出上限。",
+    "turnUsageFooter": {
+      "input": "输入",
+      "output": "输出",
+      "cacheRead": "缓存命中",
+      "cacheNotReported": "缓存未上报",
+      "cache": "缓存",
+      "context": "上下文",
+      "estimatedHint": "上游未返回完整用量，数值为估算"
+    }
   },
   "security": {
     "parent": "设置",

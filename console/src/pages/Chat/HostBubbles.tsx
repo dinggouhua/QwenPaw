@@ -80,6 +80,8 @@ import {
   getResponseMessageDisplayMode,
   groupResponseMessages,
 } from "./messageDisplay";
+import TurnUsageFooter from "./components/TurnUsageFooter";
+import { extractTurnUsageFromOutputMessages } from "./turnUsage";
 import styles from "./HostBubbles.module.less";
 import LazyAccordion from "./LazyAccordion";
 import {
@@ -422,6 +424,12 @@ function DefaultHostResponseCard({
     () => AgentScopeRuntimeResponseBuilder.mergeToolMessages(data.output),
     [data.output],
   );
+  const turnUsageSnapshot = useMemo(
+    () => extractTurnUsageFromOutputMessages(
+      (data.output ?? []) as unknown as { metadata?: unknown }[],
+    ),
+    [data.output],
+  );
   const canceledWithoutReply =
     data.status === "canceled" && !data.output?.length;
   const showThinking = useSyncExternalStore(
@@ -559,6 +567,9 @@ function DefaultHostResponseCard({
       {contentAppend}
       {AgentScopeRuntimeResponseBuilder.maybeDone(data) ? (
         <ResponseArtifactList messages={messages} />
+      ) : null}
+      {data.status === "completed" && turnUsageSnapshot ? (
+        <TurnUsageFooter snapshot={turnUsageSnapshot} />
       ) : null}
       {!hideActions ? (
         canceledWithoutReply ? (
