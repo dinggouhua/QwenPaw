@@ -18,6 +18,7 @@ import {
 import type { SkillSpec } from "../../../api/types";
 import type { HarnessDiscoveredSkill } from "../../../api/modules/harness";
 import { PageHeader } from "@/components/PageHeader";
+import { EmptyState } from "@/components/EmptyState";
 import { useSkillsPage } from "./useSkillsPage";
 import styles from "./index.module.less";
 import { useMemo, useCallback, useState } from "react";
@@ -233,19 +234,13 @@ function SkillsPage() {
       )}
 
       {skills.length === 0 ? (
-        <div
-          className={`${styles.emptyState} ${
-            providerSkills.length > 0 ? styles.emptyStateCompact : ""
-          }`}
-        >
-          <div className={styles.emptyStateBadge}>
-            {t("skills.emptyStateBadge")}
-          </div>
-          <h2 className={styles.emptyStateTitle}>
-            {t("skills.emptyStateTitle")}
-          </h2>
-          <p className={styles.emptyStateText}>{t("skills.emptyStateText")}</p>
-          <div className={styles.emptyStateActions}>
+        <EmptyState
+          variant={providerSkills.length > 0 ? "plain" : "page"}
+          size={providerSkills.length > 0 ? "compact" : "default"}
+          badge={t("skills.emptyStateBadge")}
+          title={t("skills.emptyStateTitle")}
+          description={t("skills.emptyStateText")}
+          actions={
             <Button
               type="primary"
               className={styles.primaryActionButton}
@@ -254,17 +249,14 @@ function SkillsPage() {
             >
               {t("skills.emptyStateCreate")}
             </Button>
-          </div>
-        </div>
+          }
+        />
       ) : sortedSkills.length === 0 ? (
-        <div className={styles.noSearchResults}>
-          <span className={styles.noSearchResultsIcon}>
-            <Search size={28} aria-hidden="true" />
-          </span>
-          <span className={styles.noSearchResultsText}>
-            {t("skills.noSearchResults")}
-          </span>
-        </div>
+        <EmptyState
+          size="compact"
+          icon={<Search size={22} strokeWidth={1.6} />}
+          title={t("skills.noSearchResults")}
+        />
       ) : (
         <LayoutGroup>
           {/* Enabled Skills Section */}

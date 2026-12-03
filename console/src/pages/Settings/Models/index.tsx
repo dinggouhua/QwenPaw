@@ -30,6 +30,7 @@ import {
   ModelManageModal,
 } from "./components";
 import { PageHeader } from "@/components/PageHeader";
+import { EmptyState } from "@/components/EmptyState";
 import { useTranslation } from "react-i18next";
 import type { ProviderInfo } from "../../../api/types/provider";
 import {
@@ -443,14 +444,13 @@ function ModelsPage() {
 
               {/* ---- Tab Content ---- */}
               {hasSearchQuery && !activeTabHasSearchResults ? (
-                <div className={styles.searchEmpty} role="status">
-                  <SearchX size={18} strokeWidth={1.6} aria-hidden="true" />
-                  <span>
-                    {t("models.noSearchResults", {
-                      query: deferredSearchQuery.trim(),
-                    })}
-                  </span>
-                </div>
+                <EmptyState
+                  size="compact"
+                  icon={<SearchX size={18} strokeWidth={1.6} />}
+                  title={t("models.noSearchResults", {
+                    query: deferredSearchQuery.trim(),
+                  })}
+                />
               ) : activeTab === "cloud" ? (
                 <>
                   {/* Cloud Configured */}
@@ -479,18 +479,11 @@ function ModelsPage() {
                         {renderProviderCards(cloudConfiguredUngrouped)}
                       </div>
                     ) : (
-                      <div className={styles.emptyConfigured}>
-                        <span
-                          className={styles.emptyConfiguredIcon}
-                          aria-hidden="true"
-                        >
-                          <Plug size={22} strokeWidth={1.6} />
-                        </span>
-                        <div>
-                          <h3>{t("models.connectProviderTitle")}</h3>
-                          <p>{t("models.noConfigured")}</p>
-                        </div>
-                      </div>
+                      <EmptyState
+                        icon={<Plug size={20} strokeWidth={1.6} />}
+                        title={t("models.connectProviderTitle")}
+                        description={t("models.noConfigured")}
+                      />
                     )}
                   </div>
 
