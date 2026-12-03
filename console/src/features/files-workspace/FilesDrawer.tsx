@@ -35,8 +35,8 @@ import styles from "./FilesWorkspace.module.less";
 
 const PREVIEW_WIDTH_STORAGE_KEY = "qwenpaw-files-preview-width";
 const WORKSPACE_WIDTH_STORAGE_KEY = "qwenpaw-files-workspace-width";
-const MIN_DRAWER_WIDTH = 420;
-const MIN_CHAT_WIDTH = 420;
+const MIN_DRAWER_WIDTH = 360;
+const MIN_CHAT_WIDTH = 360;
 const FilesWorkspace = lazy(() => import("./FilesWorkspace"));
 
 function readStoredWidth(key: string): number {
@@ -90,7 +90,12 @@ export default function FilesDrawer({
   const [loading, setLoading] = useState(false);
   const [loadFailed, setLoadFailed] = useState(false);
   const [isResizing, setIsResizing] = useState(false);
-  const [isFullscreen, setIsFullscreen] = useState(false);
+  // On narrow viewports the preview takes the whole screen by default;
+  // the fullscreen toggle can always bring it back to a docked panel.
+  const [isFullscreen, setIsFullscreen] = useState(() =>
+    typeof window !== "undefined" &&
+    window.matchMedia("(max-width: 900px)").matches,
+  );
   const [memoryTagToBrowse, setMemoryTagToBrowse] = useState<string>();
   const prefersReducedMotion = useReducedMotion();
   const isWorkspace = state.kind === "workspace";
