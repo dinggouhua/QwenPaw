@@ -24,7 +24,9 @@ import {
   Check,
   SlidersHorizontal,
 } from "lucide-react";
-import { useEffect, useId, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
+import type { ChangeEvent } from "react";
+import { buildThemeBundle, parseThemeBundle } from "@/utils/themeBundle";
 import {
   getUiDensity,
   setUiDensity,
@@ -141,6 +143,8 @@ export default function GeneralSettings() {
     resetUserTheme,
   } = useTheme();
   const { message } = App.useApp();
+  const themeFileRef = useRef<HTMLInputElement>(null);
+  const [themeTransferBusy, setThemeTransferBusy] = useState(false);
   const [editorOpen, setEditorOpen] = useState(false);
   const screens = Grid.useBreakpoint();
   const viewportIsMobile = useIsMobile();
@@ -228,6 +232,56 @@ export default function GeneralSettings() {
       );
     } finally {
       setSavingTheme(false);
+    }
+  };
+
+  const exportTheme = async () => {
+    setThemeTransferBusy(true);
+    try {
+      const blob = await buildThemeBundle(draftTheme);
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `qwenpaw-theme-${new Date().toISOString().slice(0, 10)}.zip`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+      message.success(t("settingsCenter.themeExported", "Theme exported"));
+    } catch {
+      message.error(
+        t("settingsCenter.themeExportFailed", "Could not export this theme"),
+      );
+    } finally {
+      setThemeTransferBusy(false);
+    }
+  };
+
+  const importTheme = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = "";
+    if (!file) return;
+    setThemeTransferBusy(true);
+    try {
+      const { theme } = await parseThemeBundle(file);
+      const next: ThemeConfig = {
+        ...draftTheme,
+        ...theme,
+        dark: { ...draftTheme.dark, ...theme.dark },
+      };
+      setDraftTheme(next);
+      setThemePreview(next);
+      await saveUserTheme(next);
+      message.success(t("settingsCenter.themeImported", "Theme imported"));
+    } catch {
+      message.error(
+        t(
+          "settingsCenter.themeImportFailed",
+          "That file is not a valid QwenPaw theme bundle",
+        ),
+      );
+    } finally {
+      setThemeTransferBusy(false);
     }
   };
 
@@ -607,6 +661,35 @@ export default function GeneralSettings() {
                   <SlidersHorizontal size={16} />
                   {t("settingsCenter.customTheme", "Custom theme")}
                 </motion.button>
+              </div>
+              <div className={styles.themeIoSRow}>
+                <span className={styles.themeIoHint}>
+                  {t(
+                    "settingsCenter.themeTransferHint",
+                    "Share this theme as a .zip, or import one.",
+                  )}
+                </span>
+                <Button
+                  size="small"
+                  loading={themeTransferBusy}
+                  onClick={exportTheme}
+                >
+                  {t("settingsCenter.themeExport", "Export")}
+                </Button>
+                <Button
+                  size="small"
+                  disabled={themeTransferBusy}
+                  onClick={() => themeFileRef.current?.click()}
+                >
+                  {t("settingsCenter.themeImport", "Import")}
+                </Button>
+                <input
+                  ref={themeFileRef}
+                  type="file"
+                  accept=".zip,application/zip"
+                  hidden
+                  onChange={importTheme}
+                />
               </div>
             </div>
           </Cascade>
