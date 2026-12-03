@@ -845,6 +845,44 @@
 }
 /* End #6852 */
 
+/* Fix: Markdown tables in chat bubbles must wrap cells instead of clipping.
+ * The vendor stylesheet sets `white-space: pre` on td/th and lets the table
+ * size to `max-content`, so CJK text never wraps and the last column gets cut.
+ * Keep the table inside the bubble and let cells wrap normally.
+ * Ref: https://github.com/dinggouhua/QwenPaw/issues/3 */
+.chatMessagesArea :global {
+  [class*="bubble-start"] .x-markdown table,
+  [class*="bubble-assistant"] .x-markdown table,
+  [class*="bubble-user"] .x-markdown table {
+    display: table;
+    width: 100%;
+    max-width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+    overflow: visible;
+  }
+
+  [class*="bubble-start"] .x-markdown table th,
+  [class*="bubble-start"] .x-markdown table td,
+  [class*="bubble-assistant"] .x-markdown table th,
+  [class*="bubble-assistant"] .x-markdown table td,
+  [class*="bubble-user"] .x-markdown table th,
+  [class*="bubble-user"] .x-markdown table td {
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+    vertical-align: top;
+  }
+
+  [class*="bubble-start"] .x-markdown table code,
+  [class*="bubble-assistant"] .x-markdown table code,
+  [class*="bubble-user"] .x-markdown table code {
+    white-space: normal;
+    word-break: normal;
+  }
+}
+/* End table wrap fix */
+
 /* Fix #6583: Keep enough attachment cards visible to verify a multi-file
  * selection, while bounding very large drops to three scrollable rows. */
 .chatMessagesArea :global {
