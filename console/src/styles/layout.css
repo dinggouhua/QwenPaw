@@ -4,7 +4,7 @@ body {
   overflow: hidden;
   margin: 0;
   padding: 0;
-  background: var(--app-bg);
+  background: var(--app-surface-chrome);
 }
 
 /* Restore a keyboard-only focus indicator removed by the design reset. */
@@ -14,7 +14,7 @@ a[href]:focus-visible {
 }
 
 .qwenpaw-layout {
-  background: var(--app-bg);
+  background: var(--app-surface-chrome);
 }
 
 /* ─── Dark mode global token overrides ─────────────────────────────────────── */
@@ -23,19 +23,19 @@ html.dark-mode {
 }
 
 html.dark-mode body {
-  background: var(--app-bg);
+  background: var(--app-surface-chrome);
   color: var(--app-text);
 }
 
 /* Ant Design layout background in dark mode */
 html.dark-mode .ant-layout,
 html.dark-mode .qwenpaw-layout {
-  background: var(--app-bg) !important;
+  background: var(--app-surface-chrome) !important;
 }
 
 html.dark-mode .ant-layout-content,
 html.dark-mode .qwenpaw-layout-content {
-  background: var(--app-bg) !important;
+  background: var(--app-surface-content) !important;
 }
 
 /* Page content area background */

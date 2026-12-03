@@ -89,6 +89,14 @@
   --app-bg: #f9f8f4;
   --app-surface: #ffffff;
   --app-surface-subtle: #faf9f7;
+  /* Regional surfaces: chrome (outer frame), sidebar, content canvas.
+   * Modules should pick the region they live in instead of guessing. */
+  --app-surface-chrome: var(--app-bg);
+  --app-surface-sidebar: var(--app-surface-subtle);
+  --app-surface-content: var(--app-surface);
+  --app-glass-chrome: color-mix(in srgb, var(--app-surface-chrome) 92%, transparent);
+  --app-glass-sidebar: color-mix(in srgb, var(--app-surface-sidebar) 88%, transparent);
+  --app-glass-content: color-mix(in srgb, var(--app-surface-content) 96%, transparent);
   --app-surface-raised: #ffffff;
   /* Inset strips such as table headers, which sit lower than the card. */
   --app-surface-sunken: #f9f8f4;
@@ -202,6 +210,12 @@ html.dark-mode {
   --app-bg: #141414;
   --app-surface: #1f1f1f;
   --app-surface-subtle: #1a1a1a;
+  --app-surface-chrome: var(--app-bg);
+  --app-surface-sidebar: var(--app-surface-subtle);
+  --app-surface-content: var(--app-surface);
+  --app-glass-chrome: color-mix(in srgb, var(--app-surface-chrome) 92%, transparent);
+  --app-glass-sidebar: color-mix(in srgb, var(--app-surface-sidebar) 88%, transparent);
+  --app-glass-content: color-mix(in srgb, var(--app-surface-content) 96%, transparent);
   --app-surface-raised: #262626;
   --app-surface-sunken: #262626;
   --app-shell-bg: #1a1a1a;
