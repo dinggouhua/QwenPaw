@@ -399,6 +399,14 @@
 }
 
 /* Chat messages scrollable area */
+/* Reading column: cap the conversation width so long replies keep a
+ * comfortable line length; the scroll container itself stays full height. */
+.chatMessagesArea {
+  width: 100%;
+  max-width: var(--app-chat-width);
+  margin-inline: auto;
+}
+
 .chatMessagesArea {
   // Keep the SDK reverse list and the forward history window geometrically
   // identical, including the gaps around the SDK's short-list filler.
@@ -936,4 +944,11 @@
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+/* Keep the composer aligned with the reading column. */
+.chatPageRoot :global(.qwenpaw-chat-anywhere-input-wrapper),
+.chatPageRoot :global(.qwenpaw-chat-anywhere-sender-wrapper) {
+  max-width: var(--app-chat-width) !important;
+  width: 100%;
 }

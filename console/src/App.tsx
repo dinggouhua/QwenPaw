@@ -65,6 +65,12 @@ import {
   subscribeUiFontSize,
   UI_FONT_SIZE_DEFAULT,
 } from "./utils/uiFontSizePreference";
+import {
+  applyUiDensityToRoot,
+  getUiDensity,
+  subscribeUiDensity,
+  UI_DENSITY_DEFAULT,
+} from "./utils/uiDensityPreference";
 import type { ThemeConfig } from "./api/modules/theme";
 import "./styles/tokens.css";
 import "./styles/layout.css";
@@ -379,6 +385,11 @@ function AppInner({
   useLayoutEffect(() => {
     applyUiFontSizeToRoot(effectiveFontSize);
   }, [effectiveFontSize]);
+  const uiDensity = useSyncExternalStore(subscribeUiDensity, getUiDensity);
+  // Density only drives list/row heights, so the desktop OS shell can share it.
+  useLayoutEffect(() => {
+    applyUiDensityToRoot(osActive ? UI_DENSITY_DEFAULT : uiDensity);
+  }, [uiDensity, osActive]);
   const selectedTheme = isDark ? bailianDarkTheme : bailianTheme;
   const sparkTheme = (selectedTheme as { theme?: AntThemeConfig }).theme;
   const lang = i18n.resolvedLanguage || i18n.language || "en";

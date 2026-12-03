@@ -21,6 +21,8 @@
 
 :root {
   /* Radius scale: control 8 / default 10 / card & panel 16. */
+  /* Reading column for chat: keeps long replies inside a comfortable line. */
+  --app-chat-width: 900px;
   --app-radius-sm: 8px;
   --app-radius: 10px;
   --app-radius-card: 16px;
@@ -48,6 +50,8 @@
   --app-row-compact: 36px;
   --app-row-default: 44px;
   --app-row-comfortable: 52px;
+  /* Row height for settings/side navigation; density attribute overrides it. */
+  --app-density-row: 40px;
 
   /* Overlay values include their mobile viewport ceiling. */
   --app-overlay-popover-width: min(320px, calc(100vw - 32px));
@@ -315,4 +319,13 @@ html.dark-mode {
     --app-motion-distance: 0px;
     --app-motion-scale: 1;
   }
+}
+
+/* Density preference: only row heights move, controls keep their own scale. */
+html[data-ui-density="compact"] {
+  --app-density-row: 32px;
+}
+
+html[data-ui-density="comfortable"] {
+  --app-density-row: 48px;
 }

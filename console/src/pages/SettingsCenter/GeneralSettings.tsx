@@ -25,6 +25,13 @@ import {
   SlidersHorizontal,
 } from "lucide-react";
 import { useEffect, useId, useState, useSyncExternalStore } from "react";
+import {
+  getUiDensity,
+  setUiDensity,
+  subscribeUiDensity,
+  UI_DENSITY_VALUES,
+  type UiDensity,
+} from "@/utils/uiDensityPreference";
 import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
 
@@ -157,6 +164,7 @@ export default function GeneralSettings() {
   );
   const [showThinking, setShowThinking] = useState(getShowThinkingPreference);
   const uiFontSize = useSyncExternalStore(subscribeUiFontSize, getUiFontSize);
+  const uiDensity = useSyncExternalStore(subscribeUiDensity, getUiDensity);
   const rawLanguage = i18n.resolvedLanguage || i18n.language || "en";
   const currentLanguage = LANGUAGES.some(
     (language) => language.value === rawLanguage,
@@ -527,6 +535,31 @@ export default function GeneralSettings() {
                   />
                   <span className={styles.fontSizeUnit}>px</span>
                 </div>
+              </div>
+              <div className={styles.settingRow} data-setting-block>
+                <span className={styles.settingIcon}>
+                  <SlidersHorizontal size={18} />
+                </span>
+                <span className={styles.settingCopy}>
+                  <strong id="settingsUiDensityLabel">
+                    {t("settingsCenter.uiDensity", "Density")}
+                  </strong>
+                  <small>
+                    {t(
+                      "settingsCenter.uiDensityHint",
+                      "Adjust the height of list and navigation rows.",
+                    )}
+                  </small>
+                </span>
+                <Segmented
+                  aria-labelledby="settingsUiDensityLabel"
+                  value={uiDensity}
+                  onChange={(value) => setUiDensity(value as UiDensity)}
+                  options={UI_DENSITY_VALUES.map((value) => ({
+                    value,
+                    label: t(`settingsCenter.density.${value}`, value),
+                  }))}
+                />
               </div>
               <div className={styles.settingRow} data-setting-block>
                 <span className={styles.settingIcon}>
