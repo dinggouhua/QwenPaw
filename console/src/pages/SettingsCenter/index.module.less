@@ -128,7 +128,7 @@
     height: var(--app-control-md) !important;
     padding: 0 10px !important;
     border: 1px solid var(--app-border) !important;
-    border-radius: 8px !important;
+    border-radius: var(--app-radius-sm) !important;
     background: var(--app-surface) !important;
     box-shadow: none !important;
   }
@@ -380,7 +380,7 @@
     height: auto !important;
     min-height: max(36px, calc(36px * var(--app-font-scale)));
     padding: 0 12px !important;
-    border-radius: 8px !important;
+    border-radius: var(--app-radius-sm) !important;
     background: var(--app-surface-subtle) !important;
     border-color: var(--app-border) !important;
     box-shadow: none !important;
@@ -829,7 +829,7 @@
   padding: 9px 12px;
   border: 0;
   border-left: 1px solid var(--app-border);
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 var(--app-radius-sm) var(--app-radius-sm) 0;
   background: transparent;
   color: var(--app-text-secondary);
   text-align: left;
@@ -896,7 +896,7 @@
   margin: 0 0 8px;
 }
 .settingsAgentSelect :global(.ant-select-selector) {
-  border-radius: 10px !important;
+  border-radius: var(--app-radius-sm) !important;
 }
 .navItem {
   position: relative;

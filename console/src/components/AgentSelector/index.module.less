@@ -165,7 +165,7 @@
       min-height: max(32px, calc(32px * var(--app-font-scale)));
       font-size: var(--app-font-secondary);
       font-weight: normal;
-      border-radius: 8px !important;
+      border-radius: var(--app-radius-sm) !important;
       transition:
         background-color 0.2s ease,
         color 0.2s ease,
@@ -252,7 +252,7 @@
 
 // ─── Dropdown ─────────────────────────────────────────────────────────────────
 .agentSelectorDropdown {
-  border-radius: 12px !important;
+  border-radius: var(--app-radius) !important;
   overflow: hidden;
   min-width: 242px !important;
   border: 1px solid var(--app-border-subtle) !important;

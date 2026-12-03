@@ -148,7 +148,7 @@
   position: relative;
 
   &:first-child {
-    border-radius: 8px 8px 0 0;
+    border-radius: var(--app-radius-sm) var(--app-radius-sm) 0 0;
   }
 
   &:last-child {
@@ -295,7 +295,7 @@
   display: flex;
   flex-direction: column;
   gap: 0;
-  border-radius: var(--border-radius, 12px);
+  border-radius: var(--app-radius);
   background: var(--app-surface);
   border: 1px solid var(--app-border);
   box-sizing: border-box;

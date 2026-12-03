@@ -46,7 +46,7 @@ h3 {
     .ant-dropdown-menu,
     .qwenpaw-dropdown-menu
   ) {
-  border-radius: 16px !important;
+  border-radius: var(--app-radius-card) !important;
   background: var(--app-glass) !important;
   backdrop-filter: blur(20px);
   box-shadow: var(--app-shadow-panel) !important;

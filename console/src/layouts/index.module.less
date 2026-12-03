@@ -169,7 +169,7 @@
     margin-bottom: 4px;
     // Opaque background so scrolled content is hidden behind
     background: var(--app-shell-bg);
-    border-radius: 12px 12px 0 0;
+    border-radius: var(--app-radius) var(--app-radius) 0 0;
   }
 
   &.siderExpanded {
@@ -445,7 +445,7 @@
     font-size: var(--app-icon-lg) !important;
   }
 
-  border-radius: 7px !important;
+  border-radius: var(--app-radius-sm) !important;
   color: var(--app-text-secondary) !important;
 
   &:hover:not(:disabled):not([aria-disabled="true"]) {
@@ -1209,7 +1209,7 @@
 .updateModal {
   :global(.qwenpaw-modal-content) {
     padding: 0 !important;
-    border-radius: 12px !important;
+    border-radius: var(--app-radius) !important;
     overflow: visible !important;
     box-shadow: none !important;
     border: none !important;

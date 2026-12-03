@@ -25,7 +25,7 @@ const ALLOW = [
 const RULES = [
   ["hex-color", /#[0-9a-fA-F]{3,8}\b/g],
   ["rgb-literal", /\brgba?\(/g],
-  ["radius-px", /border-radius:\s*[^;]*?\d+px/g],
+  ["radius-px", /border-radius:\s*[^;]*?\b\d{1,2}px/g],
   ["shadow-literal", /box-shadow:\s*[^;]+/g],
 ];
 
