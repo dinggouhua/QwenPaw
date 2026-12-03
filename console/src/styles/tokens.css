@@ -117,7 +117,7 @@
 
   /* Text */
   --app-text: rgba(20, 20, 19, 0.88);
-  --app-text-secondary: rgba(20, 20, 19, 0.58);
+  --app-text-secondary: rgba(20, 20, 19, 0.6);
   --app-text-tertiary: rgba(20, 20, 19, 0.45);
   --app-text-quaternary: rgba(20, 20, 19, 0.25);
   --app-text-inverse: #ffffff;
