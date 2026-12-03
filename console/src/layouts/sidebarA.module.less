@@ -11,7 +11,7 @@
 .toolPanel {
   flex-shrink: 0;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   padding: 5px;
   background: var(--app-surface);
   box-shadow: 0 2px 5px rgb(0 0 0 / 2%);
@@ -28,7 +28,7 @@
 .agent {
   flex: 0 1 auto;
   width: max-content;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   &:hover,
   &:focus-within {
@@ -53,7 +53,7 @@
   position: absolute;
   inset: -5px;
   border: 0;
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: transparent;
   cursor: pointer;
 }
@@ -69,7 +69,7 @@
   height: var(--app-hit-desktop);
   padding: 0;
   border: 0;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-tertiary);
   cursor: pointer;
@@ -103,7 +103,7 @@
     padding: 0 9px;
     gap: 7px;
     font-size: 12px;
-    border-radius: 11px;
+    border-radius: var(--app-radius);
     color: var(--app-text-secondary);
     background: var(--app-fill-subtle);
     > span:last-child {
@@ -244,7 +244,7 @@
   gap: 8px;
   margin: 64px auto;
   padding: 10px 16px;
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   border: 0;
   color: var(--app-accent-text);
   background: var(--app-accent-soft);
@@ -266,7 +266,7 @@
 
 .usageModal :global(.qwenpaw-modal-content),
 .usageModal :global(.ant-modal-content) {
-  border-radius: 24px;
+  border-radius: var(--app-radius-card);
   padding: 24px;
   box-shadow: 0 24px 80px -20px rgb(35 25 12 / 24%);
 }
@@ -307,7 +307,7 @@
   padding: 8px 12px 8px 8px;
   min-height: 52px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   color: var(--app-text);
   cursor: pointer;
@@ -375,7 +375,7 @@
   padding: 0 14px;
   min-height: 40px;
   border: 1px solid color-mix(in srgb, var(--app-accent) 12%, transparent);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--app-accent);
   color: #fff;
   box-shadow: 0 3px 8px color-mix(in srgb, var(--app-accent) 18%, transparent);
@@ -460,6 +460,6 @@
   &:focus-visible {
     outline: 2px solid var(--app-accent);
     outline-offset: 4px;
-    border-radius: 4px;
+    border-radius: var(--app-radius-sm);
   }
 }

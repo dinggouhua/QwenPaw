@@ -50,7 +50,7 @@
   gap: 8px;
   padding: 12px;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 }
 
 .maskCanvas {
@@ -96,7 +96,7 @@
   :global(:is(.ant-modal-content, .qwenpaw-modal-content)) {
     padding: 0;
     overflow: hidden;
-    border-radius: 16px;
+    border-radius: var(--app-radius-card);
   }
   :global(:is(.ant-modal-header, .qwenpaw-modal-header)) {
     margin: 0;
@@ -165,7 +165,7 @@
 .typePicker {
   padding: 4px;
   background: var(--app-surface-sunken);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   :global(:is(.ant-segmented-item-label, .qwenpaw-segmented-item-label)) {
     padding: 0;
   }
@@ -173,7 +173,7 @@
     color: var(--app-accent-text);
     box-shadow: none;
     outline: 1px solid var(--app-accent-border);
-    border-radius: 7px;
+    border-radius: var(--app-radius-sm);
   }
 }
 .typeOption {
@@ -285,7 +285,7 @@
 // bordered box, mirroring the answer composer layout.
 .bodyEditorCard {
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   overflow: hidden;
   transition: border-color 0.2s;
@@ -342,7 +342,7 @@
 }
 .diagnostics {
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   :global(:is(.ant-collapse-header, .qwenpaw-collapse-header)) {
     padding: 12px !important;
@@ -384,7 +384,7 @@
   width: 100%;
   border: 1px dashed var(--app-border-strong);
   background: var(--app-surface);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-text-secondary);
   cursor: pointer;
   font: inherit;
@@ -421,7 +421,7 @@
   gap: 10px;
   padding: 14px;
   border: 1px solid var(--app-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   > label {
     font-weight: 500;
@@ -453,7 +453,7 @@
   min-height: 250px;
   padding: 14px;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow-wrap: anywhere;
   line-height: 1.85;
   pre {
@@ -544,7 +544,7 @@
   text-align: left;
   cursor: pointer;
   border: 1px solid var(--app-accent-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-accent-faint);
   color: var(--app-text);
   font: inherit;
@@ -709,7 +709,7 @@
   gap: 12px;
   padding: 14px;
   border: 1px solid var(--app-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   :global(:is(.ant-checkbox-wrapper, .qwenpaw-checkbox-wrapper)) {
     font-size: 12px;
@@ -729,7 +729,7 @@
     content: "";
     width: 3px;
     height: 40px;
-    border-radius: 3px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-border-strong);
   }
   &:hover::after,
@@ -775,7 +775,7 @@
 .assistantTurn {
   flex-shrink: 0;
   min-width: 0;
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   line-height: 1.75;
 }
 .userTurn {
@@ -831,7 +831,7 @@
   flex-shrink: 0;
   width: 28px;
   height: 28px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent-text);
   background: var(--app-accent-faint);
 }
@@ -966,7 +966,7 @@
   padding: 20px;
   margin: 16px 0;
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--app-surface);
   h2 {
     font-size: 17px;
@@ -1157,7 +1157,7 @@
   min-width: 0;
   padding: 20px;
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--app-surface);
   > * {
     flex-shrink: 0;
@@ -1181,7 +1181,7 @@
   justify-content: center;
   width: 26px;
   height: 26px;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent-text);
   background: var(--app-accent-faint);
   font-size: 12px;
@@ -1250,7 +1250,7 @@
   gap: 12px;
   padding: 16px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   > div {
     flex: 1;
@@ -1270,7 +1270,7 @@
 .resourceSummaryIcon {
   display: inline-flex;
   padding: 10px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   color: var(--app-accent-text);
 }

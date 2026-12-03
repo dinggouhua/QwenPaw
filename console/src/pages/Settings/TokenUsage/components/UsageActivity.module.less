@@ -1,6 +1,6 @@
 .card {
   border: 1px solid var(--app-border-subtle);
-  border-radius: 24px;
+  border-radius: var(--app-radius-card);
   padding: 24px;
   margin-bottom: 24px;
   background: radial-gradient(
@@ -62,7 +62,7 @@
     var(--app-fill)
   );
   border: 1px solid var(--app-border-subtle);
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
 }
 .cell {
   width: 18px;
@@ -100,7 +100,7 @@
     display: block;
     width: 11px;
     height: 11px;
-    border-radius: 3px;
+    border-radius: var(--app-radius-sm);
   }
 }
 .rankingToggle {
@@ -144,7 +144,7 @@
     grid-column: 1/-1;
     height: 4px;
     background: var(--app-fill);
-    border-radius: 4px;
+    border-radius: var(--app-radius-sm);
     overflow: hidden;
   }
   i {
@@ -225,7 +225,7 @@
 .padding {
   width: 14px;
   height: 14px;
-  border-radius: 3px;
+  border-radius: var(--app-radius-sm);
 }
 .cell[data-future="true"] {
   opacity: 0.35;

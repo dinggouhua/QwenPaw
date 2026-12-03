@@ -133,7 +133,7 @@
 .settingsPage .llmPill {
   min-height: 36px;
   padding: 6px 11px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--models-surface);
   border: 1px solid var(--models-border);
   box-shadow: none;
@@ -227,7 +227,7 @@
 .settingsPage .groupCardGlass,
 .settingsPage .providerCard {
   border: 1px solid var(--model-hairline);
-  border-radius: 24px;
+  border-radius: var(--app-radius-card);
   background: var(--models-surface);
   box-shadow: var(--model-shadow);
   backdrop-filter: none;
@@ -364,7 +364,7 @@
   text-align: left;
   font: inherit;
   border-color: var(--model-hairline);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--models-surface);
 }
 
@@ -390,7 +390,7 @@
   padding: 20px;
   margin-bottom: 0;
   border: 1px solid var(--model-hairline);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--models-surface-muted);
   text-align: left;
 }
@@ -431,7 +431,7 @@
   flex: 0 0 44px;
   height: 44px;
   border: 1px solid var(--model-hairline);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--models-surface);
   color: var(--models-text-muted);
 }
@@ -652,7 +652,7 @@
   justify-content: center;
   padding: 48px 24px;
   border: 2px dashed var(--app-border-strong);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   margin-bottom: 24px;
   text-align: center;
 }
@@ -674,7 +674,7 @@
   gap: 10px;
   padding: 10px 14px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   cursor: pointer;
   transition:
@@ -717,7 +717,7 @@
   align-items: center;
   gap: 10px;
   padding: 12px 16px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   cursor: pointer;
   transition:
@@ -740,7 +740,7 @@
 .providerCard {
   background: var(--app-surface);
 
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   border: 1px solid var(--app-border);
   transition:
     color 150ms ease,
@@ -825,7 +825,7 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: calc(11px * var(--app-font-scale));
   font-weight: 500;
   background-color: var(--app-fill);
@@ -836,7 +836,7 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: calc(11px * var(--app-font-scale));
   font-weight: 500;
   background-color: var(--app-accent-soft);
@@ -848,7 +848,7 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 6px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: calc(10px * var(--app-font-scale));
   font-weight: 700;
   letter-spacing: 0.5px;
@@ -860,7 +860,7 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: calc(11px * var(--app-font-scale));
   font-weight: 500;
   background-color: var(--app-info-bg);
@@ -981,7 +981,7 @@
   height: auto;
   min-height: max(32px, calc(32px * var(--app-font-scale)));
   font-size: var(--app-font-secondary);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
 }
 
 /* ---- Provider Group Card (Glass + Segmented) ---- */
@@ -989,7 +989,7 @@
 .groupCardGlass {
   background: var(--app-surface);
 
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   border: 1px solid var(--app-border);
   padding: 24px;
   min-width: 0;
@@ -1023,7 +1023,7 @@
 .groupSegmented {
   display: flex;
   background: var(--app-fill-subtle);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   padding: 3px;
   gap: 2px;
   margin-bottom: 18px;
@@ -1042,7 +1042,7 @@
   font-size: calc(11px * var(--app-font-scale));
   font-weight: 500;
   color: var(--app-text-tertiary);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   cursor: pointer;
   transition:
     color 150ms ease,
@@ -1110,7 +1110,7 @@
   color: var(--app-text-secondary);
   background: var(--app-fill-faint);
   padding: 8px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border-subtle);
   display: flex;
   align-items: center;
@@ -1204,7 +1204,7 @@
   padding: 7px 14px;
   background: var(--app-fill-faint);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   color: var(--app-text-secondary);
   font-size: var(--app-font-caption);
   cursor: pointer;
@@ -1282,7 +1282,7 @@
   min-width: 0;
   flex: 1 1 auto;
   border: 1px solid var(--app-border-strong);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   background: var(--app-surface-subtle);
   transition:
@@ -1382,7 +1382,7 @@
   align-items: center;
   gap: 10px;
   padding: 6px 14px;
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   cursor: pointer;
   user-select: none;
   transition:
@@ -1458,7 +1458,7 @@
 .panelSection {
   background: var(--app-surface-subtle);
   border: 1px solid var(--app-border-subtle);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   padding: 18px;
   margin: 0 16px 16px;
 }
@@ -1466,7 +1466,7 @@
 .panelSectionDashed {
   background: var(--app-surface);
   border: 1px dashed var(--app-border-strong);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   padding: 18px;
   margin: 0 16px 16px;
 }
@@ -1543,7 +1543,7 @@
   padding: 24px;
   margin: 20px;
   background: var(--app-surface-raised);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   box-shadow: var(--app-shadow-sm);
   transition:
@@ -1588,7 +1588,7 @@
   font-family: "SF Mono", "Menlo", monospace;
   background: var(--app-success-bg);
   padding: 4px 12px;
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   border: 1px solid var(--app-success-border);
 }
 
@@ -1729,7 +1729,7 @@
 .localSummaryPill {
   min-width: 120px;
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   border: 1px solid var(--app-border);
 }
@@ -1798,7 +1798,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   border: 1px solid var(--app-border-subtle);
 }
@@ -1902,7 +1902,7 @@
 .localSectionNotice {
   margin-top: 8px;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   border: 1px solid var(--app-border-subtle);
   color: var(--models-text-muted);
@@ -1921,7 +1921,7 @@
   min-width: 0;
   width: 100%;
   padding: 8px 10px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   border: 1px solid var(--app-border-subtle);
   display: flex;
@@ -1963,7 +1963,7 @@
   justify-content: center;
   min-height: 22px;
   padding: 0 10px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   font-size: calc(11px * var(--app-font-scale));
   font-weight: 600;
   line-height: 1;
@@ -2018,7 +2018,7 @@
   max-height: 480px;
   overflow-y: auto;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   margin-top: 8px;
 }
 
@@ -2193,7 +2193,7 @@
   justify-content: center;
   min-height: max(24px, calc(24px * var(--app-font-scale)));
   padding: 0 11px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-success-text);
   background: var(--app-success-bg);
   font-size: var(--app-font-caption);
@@ -2207,7 +2207,7 @@
   margin-top: 12px;
   padding: 16px;
   background: var(--app-surface-subtle);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px dashed var(--app-border-strong);
 }
 
@@ -2226,7 +2226,7 @@
     var(--app-surface-subtle) 0%,
     var(--app-surface) 100%
   );
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
 }
 
@@ -2320,7 +2320,7 @@
 .localLockedPanel {
   margin-top: 8px;
   padding: 10px 20px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   border: 1px dashed var(--models-border-strong);
   background: linear-gradient(
     135deg,
@@ -2507,7 +2507,7 @@
   .providerCard {
     padding: 16px;
     padding-bottom: 56px;
-    border-radius: 12px;
+    border-radius: var(--app-radius);
   }
 
   .cardName {
@@ -2516,7 +2516,7 @@
 
   .groupCardGlass {
     padding: 16px;
-    border-radius: 12px;
+    border-radius: var(--app-radius);
   }
 
   .groupCardGlass,
@@ -2764,7 +2764,7 @@
   width: 100%;
   padding: 16px 20px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   color: var(--app-text);
   justify-content: flex-start;
@@ -2877,7 +2877,7 @@
   min-height: 40px;
   padding: 10px 12px;
   border: 1px solid var(--model-hairline);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--model-inset);
   color: var(--app-text);
   font: inherit;
@@ -2951,7 +2951,7 @@
   --reflection-shadow: var(--app-border-subtle);
 
   border-color: var(--app-border);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   box-shadow: none;
   transition:
@@ -2971,7 +2971,7 @@
 
 .settingsPage .availableItem {
   border-color: var(--app-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   box-shadow: none;
   transition:
@@ -3025,7 +3025,7 @@
   :global(.ant-modal-content),
   :global(.qwenpaw-modal-content) {
     border: 1px solid var(--app-border);
-    border-radius: 20px;
+    border-radius: var(--app-radius-card);
     background: var(--app-surface);
     box-shadow: 0 22px 64px rgb(49 35 22 / 14%);
     overflow: hidden;
@@ -3057,7 +3057,7 @@
   :global(.ant-modal-close),
   :global(.qwenpaw-modal-close) {
     color: var(--app-text-tertiary);
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     transition:
       color 150ms ease,
       background-color 150ms ease;
@@ -3079,7 +3079,7 @@
 
 .modelManageModal .modelList {
   border: 1px solid var(--app-border-subtle);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   overflow: hidden;
   background: var(--app-surface);
 }
@@ -3125,7 +3125,7 @@
 .modelManageModal .advancedConfigToggle {
   padding: 12px 14px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   transition:
     border-color 150ms ease,
     background-color 150ms ease;
@@ -3142,7 +3142,7 @@
   .modelConfirmModal {
     :global(.ant-modal-content),
     :global(.qwenpaw-modal-content) {
-      border-radius: 16px;
+      border-radius: var(--app-radius-card);
     }
   }
 

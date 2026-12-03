@@ -49,7 +49,7 @@
 .answerBadge {
   flex-shrink: 0;
   padding: 2px 6px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: 11px;
   font-weight: 500;
   line-height: 16px;
@@ -150,7 +150,7 @@
     max-width: 100%;
     width: 240px;
     overflow: hidden;
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     border: 1px solid var(--app-border);
     img {
       display: block;
@@ -295,7 +295,7 @@
 .discussionCard {
   background: var(--app-surface);
   border: 1px solid var(--app-border);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
 }
 .post {
   padding: 24px;
@@ -365,7 +365,7 @@
   margin-left: auto;
   background: var(--app-surface-sunken);
   color: var(--app-text-secondary);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   padding: 3px 8px;
   font-size: 12px;
 }
@@ -388,7 +388,7 @@
   // Same footprint as the compose page's antd text back button.
   height: 32px;
   padding: 4px 8px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   flex: none;
   // Same ink as the compose page's antd text back button (primary text).
   color: var(--app-text);
@@ -518,18 +518,18 @@
     margin-bottom: 0;
   }
   img {
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     cursor: zoom-in;
   }
   pre {
     border: 1px solid var(--app-border);
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     font-size: 13px;
   }
   :not(pre) > code {
     background: var(--app-surface-sunken);
     padding: 2px 5px;
-    border-radius: 4px;
+    border-radius: var(--app-radius-sm);
     font-size: 0.9em;
   }
   table {
@@ -584,7 +584,7 @@
   height: 36px;
   padding: 0 16px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-accent);
   color: #fff;
   font-size: 14px;
@@ -605,7 +605,7 @@
   height: 36px;
   padding: 0 12px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-subtle);
   color: var(--app-text);
   font-size: 14px;
@@ -826,7 +826,7 @@
   }
   &::-webkit-scrollbar-thumb {
     background: var(--app-border);
-    border-radius: 2px;
+    border-radius: var(--app-radius-sm);
   }
   &::-webkit-scrollbar-track {
     background: transparent;
@@ -840,7 +840,7 @@
   width: 100%;
   padding: 4px 8px;
   border: 0;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   font-size: 13px;
@@ -872,7 +872,7 @@
   margin: 20px 0 4px;
   padding: 16px;
   background: var(--app-fill-subtle);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
 }
 .relatedTitle {
   margin: 0 0 12px;
@@ -911,7 +911,7 @@
   overflow: hidden;
   padding: 14px 16px;
   background: var(--app-surface);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   color: inherit;
   text-decoration: none;
   transition: background 0.2s;
@@ -928,7 +928,7 @@
   width: 40px;
   height: 40px;
   flex-shrink: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.5px;
@@ -966,7 +966,7 @@
   display: inline-flex;
   align-items: center;
   padding: 2px 6px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill);
   color: var(--app-text-tertiary);
   font-size: 11px;
@@ -1005,7 +1005,7 @@
   // textarea inside is focused.
   background: var(--app-surface);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   transition: border-color 0.16s ease;
   &:focus-within {
     border-color: var(--app-accent);
@@ -1063,7 +1063,7 @@
   height: 32px;
   padding: 0 8px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   cursor: pointer;
@@ -1098,7 +1098,7 @@
   height: 32px;
   padding: 0;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   font-size: 20px;
   line-height: 1;
@@ -1116,7 +1116,7 @@
     height: 28px;
     object-fit: contain;
     // Sticker art ships with a white backdrop; round it into a chip.
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     // Same multiply trick as the animated tab icon (light mode only).
     mix-blend-mode: multiply;
   }
@@ -1127,7 +1127,7 @@
   // regardless of theme tokens.
   :global(:is(.qwenpaw-popover-inner, .ant-popover-inner)) {
     padding: 12px 16px;
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
   }
 }
 .emojiPanel {
@@ -1163,7 +1163,7 @@
   width: 30px;
   height: 30px;
   border: 0;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   font-size: 22px;
   line-height: 1;
@@ -1190,7 +1190,7 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   border: 0;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   cursor: pointer;
   transition: background 0.16s ease;
@@ -1232,7 +1232,7 @@
     object-fit: contain;
     // Sticker assets ship with opaque white backgrounds; round the corners so
     // the icon reads as a chip instead of a raw white square.
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     background: transparent;
     // The GIF canvas pads the character more than the static PNGs, so platform
     // renders it at 36px (vs 24px middle tab) to match the visible sticker
@@ -1318,7 +1318,7 @@
     width: 64px;
     height: 64px;
     border: 1px solid var(--app-border);
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     object-fit: cover;
   }
   &:hover .attachRemove {
@@ -1353,7 +1353,7 @@
   height: 28px;
   padding: 0 10px;
   border: 1px solid var(--app-border);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   color: var(--app-text-secondary);
   font-size: 12px;
@@ -1437,7 +1437,7 @@
 .loginHint {
   padding: 16px;
   background: var(--app-surface-sunken);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   margin: 16px 0;
 }
 .commentItem {
@@ -1541,7 +1541,7 @@
   padding: 16px;
   background: var(--app-surface);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   scroll-margin-top: 20px;
   transition: border-color 0.16s ease;
   &:focus-within {
@@ -1576,7 +1576,7 @@
   height: 28px;
   padding: 0;
   border: 0;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   cursor: pointer;
@@ -1625,7 +1625,7 @@
   padding: 20px 24px;
   background: var(--app-surface);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
 }
 .answerHeader {
   display: flex;
@@ -1654,7 +1654,7 @@
   gap: 4px;
   padding: 4px 10px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-subtle);
   cursor: pointer;
   font-size: 12px;
@@ -1691,7 +1691,7 @@
     height: auto;
     max-height: 450px;
     background: #111;
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
   }
 }
 .body video {
@@ -1701,7 +1701,7 @@
   height: auto;
   max-height: 450px;
   background: #111;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
 }
 @media (max-width: 600px) {
   .feed {
@@ -1712,7 +1712,7 @@
   .articleCard,
   .discussionCard {
     padding: 18px 16px;
-    border-radius: 12px;
+    border-radius: var(--app-radius);
   }
   .bottomBar {
     // One adaptive row: the four actions share the strip width instead of
@@ -1792,7 +1792,7 @@
   min-height: 32px;
   padding: 0 12px;
   border: none;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text);
   font-size: 13px;
@@ -1825,7 +1825,7 @@
   flex-shrink: 0;
   padding: 4px 14px;
   border: 1px solid var(--app-border);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   color: var(--app-text-secondary);
   font: inherit;
@@ -2049,7 +2049,7 @@
   width: 128px;
   height: 72px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-sunken);
 }
 .postFooter {
@@ -2084,7 +2084,7 @@
 }
 .postTag {
   padding: 2px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-subtle);
   color: var(--app-text-tertiary);
   font-size: 12px;
@@ -2119,7 +2119,7 @@
   padding: 6px;
   background: var(--app-surface);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   box-shadow: 0 6px 20px color-mix(in srgb, var(--app-text) 10%, transparent);
 }
 .postMenuItem {
@@ -2130,7 +2130,7 @@
   min-width: 72px;
   padding: 10px;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: none;
   color: var(--app-text);
   font: inherit;

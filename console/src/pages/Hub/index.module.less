@@ -32,7 +32,7 @@
   margin-bottom: 24px;
   padding: 16px;
   border: 1px solid var(--app-error-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--app-error-bg);
   color: var(--app-error-text);
   > svg {
@@ -71,7 +71,7 @@
   padding-left: 12px;
   background: var(--hub-surface);
   border: 1px solid var(--hub-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   color: var(--hub-muted);
   input {
     font-size: 13px;
@@ -149,7 +149,7 @@
     place-items: center;
     width: 36px;
     height: 36px;
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     background: var(--hub-bg);
     color: var(--hub-muted);
     flex-shrink: 0;
@@ -230,7 +230,7 @@
 .settingsLoadingCard {
   padding: 32px;
   border: 1px solid var(--hub-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--hub-surface);
 }
 .settingsTabs {
@@ -244,13 +244,13 @@
     padding: 8px;
     height: fit-content;
     border: 1px solid var(--hub-border);
-    border-radius: 12px;
+    border-radius: var(--app-radius);
     background: var(--hub-surface);
     :global(.qwenpaw-tabs-tab) {
       margin: 4px 0;
       padding: 12px;
       text-align: left;
-      border-radius: 7px;
+      border-radius: var(--app-radius-sm);
     }
     :global(.qwenpaw-tabs-tab-active) {
       background: var(--hub-accent-soft);
@@ -274,7 +274,7 @@
 .settingsCard {
   padding: 26px;
   border: 1px solid var(--hub-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--hub-surface);
   :global(.qwenpaw-form-item:last-child) {
     margin-bottom: 0;
@@ -341,7 +341,7 @@
   min-height: 90px;
   padding: 18px;
   border: 1px solid var(--hub-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--hub-surface);
   color: var(--hub-text);
   font: inherit;
@@ -387,7 +387,7 @@
 }
 .imagePolicySection {
   padding: 22px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--hub-bg);
   border: 1px solid var(--hub-border);
 }
@@ -403,7 +403,7 @@
   gap: 16px;
   padding: 18px;
   border: 1px solid var(--hub-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--hub-surface);
 }
 .imageIdentityIcon {
@@ -411,7 +411,7 @@
   place-items: center;
   width: 36px;
   height: 36px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   color: var(--hub-accent-deep);
   background: var(--hub-accent-soft);
 }
@@ -495,7 +495,7 @@
 .rateLimitGroup {
   padding: 20px;
   border: 1px solid var(--hub-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--hub-bg);
 }
 .rateLimitFields {
@@ -507,7 +507,7 @@
 .dockerWarning {
   padding: 14px;
   margin-bottom: 20px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-error-border);
   color: var(--app-error-text);
   background: var(--app-error-bg);
@@ -518,7 +518,7 @@
   padding: 16px;
   margin-bottom: 20px;
   border: 1px solid var(--hub-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
 }
 .resourceTitle {
   margin: 26px 0 16px;
@@ -533,7 +533,7 @@
     margin: 0;
     padding: 18px;
     border: 1px solid var(--hub-border);
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     background: var(--hub-surface);
     strong {
       display: block;

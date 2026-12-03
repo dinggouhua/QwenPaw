@@ -728,7 +728,7 @@ html.dark-mode .ant-tooltip-arrow::before {
   max-height: min(360px, 60dvh);
   overflow: auto;
   padding: 10px 12px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   font-size: 13px;
   line-height: 1.5;
   white-space: normal;

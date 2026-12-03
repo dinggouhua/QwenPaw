@@ -72,7 +72,7 @@
   color: var(--app-text-secondary);
   background: var(--app-fill-subtle);
   border: 1px solid var(--app-border);
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   padding: 2px 8px;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   word-break: break-all;
@@ -81,7 +81,7 @@
 /* ─── Log Viewer ─────────────────────────────────────────────────────────── */
 .logViewer {
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   padding: 12px;
   min-height: 120px;
   background: var(--app-fill-faint);
@@ -163,7 +163,7 @@
 .toolbar {
   padding: 12px;
   background: var(--app-fill-faint);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
 }
 .toolbarLeft {
   flex: 1;
@@ -175,7 +175,7 @@
 .logViewer {
   min-height: 240px;
   max-height: min(60vh, 720px);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   padding: 18px;
   line-height: 1.75;
 }
@@ -183,7 +183,7 @@
   margin-top: 12px;
 }
 .logPathValue {
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 }
 @media (max-width: 600px) {
   .content {

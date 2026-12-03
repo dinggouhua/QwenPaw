@@ -94,7 +94,7 @@
 .searchInput {
   height: auto;
   min-height: max(38px, calc(38px * var(--app-font-scale)));
-  border-radius: 11px;
+  border-radius: var(--app-radius);
 }
 
 .navigation {
@@ -175,7 +175,7 @@
   min-height: var(--app-control-md);
   padding: 0 12px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-text);
   text-align: left;
   background: transparent;
@@ -275,7 +275,7 @@
 .settingsCard {
   overflow: hidden;
   border: 1px solid var(--app-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
 }
 
@@ -348,7 +348,7 @@
     height: auto;
     min-height: max(36px, calc(36px * var(--app-font-scale)));
     padding-inline: 12px;
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-surface-subtle);
     border-color: var(--app-border);
     box-shadow: none;
@@ -401,7 +401,7 @@
     min-height: 36px;
     padding: 4px 10px;
     border: 1px solid var(--app-border);
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-surface-subtle);
     box-shadow: none;
     transition:
@@ -426,7 +426,7 @@
   :global(.qwenpaw-color-picker-color-block) {
     width: 24px;
     height: 24px;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
   }
 
   :global(.ant-slider),
@@ -452,7 +452,7 @@
   width: 24px;
   height: 24px;
   border: 1px solid var(--app-border);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   font-size: 13px;
   font-weight: 650;
   line-height: 1;
@@ -464,7 +464,7 @@
   flex: none;
   width: var(--app-icon-box);
   height: var(--app-icon-box);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent-text);
   background: var(--app-accent-soft);
   place-items: center;
@@ -556,7 +556,7 @@
   min-width: 0;
   padding: 11px 12px;
   border: 1px solid var(--app-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   cursor: pointer;
 
   &:hover {
@@ -649,7 +649,7 @@
 }
 .navItem {
   height: 40px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   margin: 2px 0;
   transition:
     background 140ms ease,
@@ -689,7 +689,7 @@
   :global(.qwenpaw-alert-info) {
     background: var(--app-fill-subtle);
     border: 1px solid var(--app-border-subtle);
-    border-radius: 14px;
+    border-radius: var(--app-radius-card);
     color: var(--app-text-secondary);
     :global(.ant-alert-icon),
     :global(.qwenpaw-alert-icon) {
@@ -698,7 +698,7 @@
   }
   :global(.ant-card),
   :global(.qwenpaw-card) {
-    border-radius: 20px;
+    border-radius: var(--app-radius-card);
     border-color: var(--app-border-subtle);
     background: var(--app-surface);
   }
@@ -708,7 +708,7 @@
   }
   :global(.ant-btn),
   :global(.qwenpaw-btn) {
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
   }
 }
 .mobileNavigation {
@@ -767,7 +767,7 @@
 .navigationPage {
   max-width: 1040px;
   .settingsCard {
-    border-radius: 22px;
+    border-radius: var(--app-radius-card);
   }
   .itemGrid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -779,7 +779,7 @@
     flex-wrap: wrap;
     min-height: 76px;
     padding: 16px;
-    border-radius: 16px;
+    border-radius: var(--app-radius-card);
     border-color: var(--app-border-subtle);
     transition:
       background 140ms ease,
@@ -849,7 +849,7 @@
 :global([data-search-highlight="true"]) {
   outline: 2px solid var(--app-accent-border);
   outline-offset: 5px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   scroll-margin-block: 24px;
 }
 
@@ -929,7 +929,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-accent-soft);
   border: 1px solid var(--app-accent-border);
 }

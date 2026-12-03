@@ -20,13 +20,13 @@
   :global(.ant-slider-rail),
   :global(.qwenpaw-slider-rail) {
     height: 24px;
-    border-radius: 16px;
+    border-radius: var(--app-radius-card);
     background: var(--app-fill-strong) !important;
   }
   :global(.ant-slider-track),
   :global(.qwenpaw-slider-track) {
     height: 24px;
-    border-radius: 16px;
+    border-radius: var(--app-radius-card);
     background: var(--app-accent) !important;
   }
   :global(.ant-slider-step),
@@ -161,7 +161,7 @@
   max-width: 100%;
   padding: 6px 4px;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   font: inherit;
@@ -189,7 +189,7 @@
   height: 32px;
   padding: 0;
   border: 0;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   cursor: pointer;
@@ -229,7 +229,7 @@
   min-height: 32px;
   padding: 0 6px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   font: inherit;
@@ -246,7 +246,7 @@
   justify-content: center;
   height: 24px;
   margin: 10px 10px 8px;
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-fill-strong);
   color: var(--app-text-tertiary);
 }
@@ -261,7 +261,7 @@
   min-height: max(32px, calc(32px * var(--app-font-scale)));
   padding: 0 9px;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   font-size: var(--app-font-body);

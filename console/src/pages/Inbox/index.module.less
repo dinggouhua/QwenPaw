@@ -97,7 +97,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
 }
 
 .messagesError {
@@ -184,7 +184,7 @@
 .messageDetailPayload {
   margin: 0;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   background: var(--app-surface);
   font-size: var(--app-font-caption);
@@ -196,7 +196,7 @@
 .mailBodyBlock {
   margin: 0;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   background: var(--app-surface);
   font-size: var(--app-font-caption);
@@ -210,7 +210,7 @@
 .mailTraceList {
   margin: 0;
   padding: 10px 12px 10px 28px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   background: var(--app-surface);
   font-size: var(--app-font-caption);
@@ -243,7 +243,7 @@
 .traceLoading,
 .traceEmpty {
   padding: 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px dashed var(--app-border-strong);
   color: var(--app-text-secondary);
   margin: auto;
@@ -268,7 +268,7 @@
 
 .traceCollapse {
   border: none;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   transition: background 0.2s ease;
 
@@ -407,7 +407,7 @@
   max-width: min(82%, 680px);
   background: var(--app-fill-subtle);
   color: var(--app-text);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   padding: 10px 12px;
   font-size: var(--app-font-body);
   line-height: 1.6;
@@ -432,7 +432,7 @@
   flex-direction: column;
   gap: 0;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   background: var(--app-surface);
 }
@@ -469,7 +469,7 @@
 
 .traceJsonBlock {
   margin: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   padding: 10px 12px;
   font-size: var(--app-font-caption);
@@ -517,7 +517,7 @@
   :global(pre) {
     margin: 8px 0;
     padding: 8px 10px;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-surface);
     border: 1px solid var(--app-border);
     overflow-x: auto;

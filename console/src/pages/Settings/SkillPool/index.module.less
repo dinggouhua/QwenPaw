@@ -85,7 +85,7 @@
   display: grid;
   gap: 10px;
   padding: 14px 16px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-error-border);
   background: var(--app-error-bg);
 }
@@ -157,7 +157,7 @@
   }
 
   &:only-child {
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     border-bottom: 1px solid var(--app-border);
   }
 
@@ -198,7 +198,7 @@
   font-size: var(--app-font-caption);
   font-weight: 500;
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   white-space: nowrap;
   background-color: var(--app-fill);
   color: var(--app-text-secondary);
@@ -211,7 +211,7 @@
   font-size: var(--app-font-caption);
   font-weight: 500;
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   white-space: nowrap;
 
   &.synced {
@@ -392,7 +392,7 @@
 .fileIcon {
   width: 52px;
   height: 52px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill);
   font-size: 34px;
   display: flex;
@@ -404,7 +404,7 @@
 .skillEmoji {
   width: 52px;
   height: 52px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill);
   font-size: 28px;
   line-height: 1;
@@ -429,7 +429,7 @@
 .builtinTag {
   font-size: var(--app-font-caption);
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-weight: 500;
   background-color: var(--app-fill);
   color: var(--app-text-secondary);
@@ -441,7 +441,7 @@
 .customTag {
   font-size: var(--app-font-caption);
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-weight: 500;
   background-color: var(--app-warning-bg);
   color: var(--app-warning-text);
@@ -453,7 +453,7 @@
 .automationTag {
   font-size: var(--app-font-caption);
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-weight: 500;
   background-color: var(--app-success-bg);
   color: var(--app-success-text);
@@ -484,7 +484,7 @@
     color: var(--app-text);
     font-weight: 500;
     padding: 1px 8px;
-    border-radius: 4px;
+    border-radius: var(--app-radius-sm);
     background-color: var(--app-fill-subtle);
   }
 
@@ -523,7 +523,7 @@
   align-items: center;
   width: fit-content;
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   font-size: var(--app-font-caption);
   font-weight: 500;
   border: 1px solid transparent;
@@ -585,7 +585,7 @@
   font-weight: 500;
   line-height: 1.35;
   padding: 0 6px;
-  border-radius: 3px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-info-bg);
   color: var(--app-info-text);
   border: 1px solid var(--app-info-border);
@@ -606,7 +606,7 @@
   font-size: var(--app-font-secondary);
   line-height: 1.35;
   padding: 1px 8px;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-weight: 500;
   background-color: var(--app-fill-subtle);
   color: var(--app-text);
@@ -615,7 +615,7 @@
 
 /* ─── Tags ────────────────────────────────────────────────────────────────── */
 .descriptionText {
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
   box-sizing: border-box;
   border: 1px solid var(--app-border-subtle);
@@ -679,7 +679,7 @@
   background-color: var(--app-surface-raised);
   color: var(--app-text);
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 }
 
 .deleteButton {
@@ -688,7 +688,7 @@
   min-height: max(34px, calc(34px * var(--app-font-scale)));
   font-size: var(--app-font-body);
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   background-color: var(--app-surface-raised);
   color: var(--app-text-secondary);
@@ -699,7 +699,7 @@
   width: var(--app-icon-box);
   height: var(--app-icon-box);
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 }
 
 .automationMixedButton {
@@ -714,7 +714,7 @@
     left: 50%;
     width: 10px;
     height: 2px;
-    border-radius: 2px;
+    border-radius: var(--app-radius-sm);
     background: currentColor;
     content: "";
     transform: translateX(-50%);
@@ -726,7 +726,7 @@
   gap: 12px;
   padding: 12px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
 }
 
@@ -856,13 +856,13 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
 }
 .skillsList {
-  border-radius: 18px;
+  border-radius: var(--app-radius-card);
   border: 1px solid var(--app-border-subtle);
   overflow: hidden;
 }
 .batchActions {
   padding: 6px 12px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--app-accent-faint);
 }
 .cardFooter {

@@ -6,7 +6,7 @@
   align-items: center;
   gap: 5px;
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   cursor: pointer;
   font-size: var(--app-font-body);
   font-weight: 500;
@@ -155,7 +155,7 @@
   font-size: 14px;
   transition: background 0.12s;
   gap: 8px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
 
   &.modelItemActive {
     font-weight: 500;
@@ -181,7 +181,7 @@
   display: inline-flex;
   align-items: center;
   padding: 1px 6px;
-  border-radius: 99px;
+  border-radius: 999px;
   font-size: 11px;
   font-weight: 500;
   border: 1px solid var(--app-success-border);
@@ -192,7 +192,7 @@
   display: inline-flex;
   align-items: center;
   padding: 1px 6px;
-  border-radius: 99px;
+  border-radius: 999px;
   font-size: 11px;
   font-weight: 500;
   border: 1px solid var(--app-info-border);
@@ -212,19 +212,19 @@
   margin: 4px 8px;
   padding: 9px 10px;
   border: 1px solid var(--ms-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
 }
 
 .candidateModelSection,
 .agentModelSettings {
   margin: 8px;
   border: 1px solid var(--ms-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
 }
 
 .agentModelSettings {
   margin: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
 }
 
@@ -236,7 +236,7 @@
   width: 100%;
   padding: 9px 10px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: transparent;
   font-size: 12px;
@@ -295,7 +295,7 @@
   flex-shrink: 0;
   padding: 5px;
   border: 0;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-faint);
   background: transparent;
   cursor: pointer;
@@ -313,7 +313,7 @@
   flex-shrink: 0;
   padding: 5px 8px;
   border: 0;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-text-inverse);
   font-size: 12px;
   cursor: pointer;
@@ -350,7 +350,7 @@
     gap: 5px;
     padding: 4px 7px;
     border: 1px solid var(--ms-border);
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     color: var(--ms-text-muted);
     background: transparent;
     cursor: pointer;
@@ -521,14 +521,14 @@
   max-width: calc(100vw - 24px);
   padding: 6px;
   border: 1px solid var(--ms-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--ms-surface);
   box-shadow: var(--ms-dropdown-shadow);
 
   :global(.ant-select-item) {
     min-height: 34px;
     padding: 7px 9px;
-    border-radius: 7px;
+    border-radius: var(--app-radius-sm);
     color: var(--ms-text);
     font-size: 12px;
     line-height: 20px;
@@ -583,7 +583,7 @@
   min-height: 36px;
   padding: 3px;
   border: 1px solid var(--ms-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: var(--ms-surface);
 
@@ -596,7 +596,7 @@
   :global(.qwenpaw-segmented-item) {
     min-height: 28px;
     border: 1px solid transparent;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     color: var(--ms-text-muted);
     font-size: 12px;
     line-height: 28px;
@@ -628,7 +628,7 @@
   :global(.ant-segmented-thumb),
   :global(.qwenpaw-segmented-thumb) {
     border: 1px solid color-mix(in srgb, var(--ms-accent) 42%, transparent) !important;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     background: color-mix(
       in srgb,
       var(--ms-accent) 16%,
@@ -648,7 +648,7 @@
     align-items: center;
     gap: 3px;
     padding: 5px 6px;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     background: var(--ms-fallback-bg);
   }
 
@@ -680,7 +680,7 @@
   min-width: 132px;
   padding: 7px 14px;
   border: 0;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-text-inverse);
   font-size: 12px;
   cursor: pointer;
@@ -734,7 +734,7 @@
   margin-top: 4px;
   padding: 8px 12px;
   border: 1px solid var(--app-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill);
   color: var(--app-text);
   font: inherit;
@@ -890,7 +890,7 @@
   width: 380px;
   max-height: min(620px, 72vh);
   border-color: var(--model-hairline);
-  border-radius: 24px;
+  border-radius: var(--app-radius-card);
   background: var(--ms-surface);
   box-shadow: var(--model-overlay-shadow);
 }
@@ -919,7 +919,7 @@
   height: 40px;
   padding: 0;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: transparent;
   cursor: pointer;
@@ -935,14 +935,14 @@
   padding: 4px;
   margin: 0 16px 8px;
   border: 0;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--ms-surface-muted);
 }
 
 .tabButton {
   min-height: 36px;
   padding: 0 12px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   font-size: 12px;
   letter-spacing: 0;
@@ -991,7 +991,7 @@
   min-height: 40px;
   padding: 8px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: transparent;
   font-family: inherit;
@@ -1005,7 +1005,7 @@
 
 .modelItem {
   min-height: 44px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   margin: 2px 0;
   padding: 0 8px 0 4px;
   color: var(--ms-text);
@@ -1070,7 +1070,7 @@
   margin: 4px 2px 8px;
   padding: 8px 10px;
   border: 1px solid var(--ms-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: var(--ms-surface-muted);
 }
@@ -1085,7 +1085,7 @@
 .moreToggle,
 .connectEntry {
   min-height: 38px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: transparent;
   font-family: inherit;
@@ -1120,14 +1120,14 @@
 
 .candidateItem {
   min-height: 48px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--ms-candidate-bg);
 }
 
 .addCandidateButton,
 .saveAgentSettings {
   min-height: 36px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--ms-primary);
   box-shadow: 0 3px 8px color-mix(in srgb, var(--ms-primary) 22%, transparent);
   transition:
@@ -1186,7 +1186,7 @@
   min-height: 42px;
   padding: 8px 10px;
   border: 1px solid var(--ms-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-text-muted);
   background: var(--ms-surface-muted);
   font-size: 12px;
@@ -1202,7 +1202,7 @@
   min-height: 30px;
   padding: 4px 9px;
   border: 1px solid var(--ms-border-strong);
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   color: var(--ms-accent);
   background: var(--ms-surface);
   cursor: pointer;
@@ -1318,7 +1318,7 @@
   .panel {
     width: calc(100vw - 12px);
     max-height: min(640px, 78vh);
-    border-radius: 20px;
+    border-radius: var(--app-radius-card);
   }
 
   .trigger {
@@ -1407,7 +1407,7 @@
   width: 40px;
   height: 40px;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   cursor: pointer;
@@ -1447,7 +1447,7 @@
   justify-content: center;
   flex-shrink: 0;
   border: 0;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   cursor: pointer;
   &:disabled {
@@ -1475,7 +1475,7 @@
   margin: 8px 0 12px;
   padding: 12px;
   border: 1px solid var(--model-hairline);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--model-inset);
 }
 .candidateList {
@@ -1520,19 +1520,19 @@
   width: fit-content;
   margin: 4px 12px 8px;
   padding: 3px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
 }
 .embedded .tabButton {
   min-height: 26px;
   height: 26px;
   padding: 0 16px;
   font-size: 11px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
 }
 
 .agentModelSettings {
   border: 0;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: transparent;
 }
 .agentSettingsToggle {
@@ -1571,7 +1571,7 @@
   min-height: var(--app-control-md);
   padding: 8px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-text);
   background: transparent;
   font: inherit;
@@ -1640,7 +1640,7 @@
   :global(.ant-popover-inner),
   :global(.qwenpaw-popover-inner) {
     padding: 12px;
-    border-radius: 20px;
+    border-radius: var(--app-radius-card);
     background: var(--app-surface);
     box-shadow:
       0 8px 32px rgb(0 0 0 / 12%),
@@ -1687,7 +1687,7 @@
     margin-bottom: 6px;
     padding: 12px;
     border: 1px solid var(--app-border-subtle);
-    border-radius: 12px;
+    border-radius: var(--app-radius);
     background: var(--app-surface-subtle);
   }
 
@@ -1695,7 +1695,7 @@
     min-height: 48px;
     padding: 4px 10px;
     border: 1px solid transparent;
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     transition:
       border-color 150ms ease,
       background-color 150ms ease;
@@ -1727,7 +1727,7 @@
     min-width: 112px;
     min-height: 36px;
     margin-top: 8px;
-    border-radius: 9px;
+    border-radius: var(--app-radius-sm);
     box-shadow: none;
   }
 }
@@ -1804,7 +1804,7 @@
   min-height: 36px;
   padding: 8px 12px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   font: inherit;
@@ -1838,7 +1838,7 @@
     flex: 1;
     min-width: 0;
     border: 0;
-    border-radius: 6px;
+    border-radius: var(--app-radius-sm);
     padding: 6px;
     background: var(--app-fill);
     color: inherit;

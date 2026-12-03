@@ -5,7 +5,7 @@
   display: flex;
   gap: 4px;
   padding: 5px;
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-fill-subtle);
 }
 .option {
@@ -14,7 +14,7 @@
   min-width: 0;
   cursor: pointer;
   padding: 13px 16px;
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   color: var(--app-text-secondary);
   font-size: 13px;
   > input {
@@ -36,7 +36,7 @@
   > i {
     position: absolute;
     inset: 0;
-    border-radius: 12px;
+    border-radius: var(--app-radius);
     background: var(--app-surface);
     box-shadow: var(--app-shadow-sm);
   }

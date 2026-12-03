@@ -150,7 +150,7 @@
   overflow-x: auto;
   max-height: 360px;
   overflow-y: auto;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   box-shadow: 0 1px 4px var(--app-border-subtle);
 }
 
@@ -181,7 +181,7 @@
   max-width: min(360px, 100%);
   box-sizing: border-box;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
 }
 
@@ -194,7 +194,7 @@
   box-sizing: border-box;
   padding: 10px 12px;
   border: 0;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text);
   font: inherit;
@@ -271,7 +271,7 @@
 
 .toolCallImage {
   max-width: 256px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   border: 1px solid var(--app-border);
 }
@@ -280,7 +280,7 @@
 .bubbleVideo {
   width: 256px;
   height: 144px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   overflow: hidden;
 }
@@ -289,7 +289,7 @@
   background-color: var(--app-surface-raised);
   border: 1px solid var(--app-border);
   padding-right: 4px;
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   width: fit-content;
   margin: 4px 0;
 
@@ -322,7 +322,7 @@
   &:focus-visible {
     outline: 2px solid var(--app-accent-border);
     outline-offset: 2px;
-    border-radius: 2px;
+    border-radius: var(--app-radius-sm);
   }
 }
 
@@ -330,7 +330,7 @@
 .defaultBlock {
   margin: 4px 0 4px 0;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   box-shadow: 0 1px 3px var(--app-border);
   background: var(--app-surface);
@@ -360,7 +360,7 @@
   width: 24px;
   height: 24px;
   border: none;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-quaternary);
   cursor: pointer;
@@ -459,7 +459,7 @@
   margin: 4px 0 2px 18px;
   padding: 8px 12px;
   background: var(--app-fill-faint);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   overflow-x: auto;
   max-height: 360px;
   color: var(--app-text) !important;
@@ -474,7 +474,7 @@
   :global(pre) {
     padding: 6px 10px;
     background: var(--app-fill);
-    border-radius: 4px;
+    border-radius: var(--app-radius-sm);
     overflow-x: auto;
   }
   :global(code) {

@@ -39,13 +39,13 @@
   gap: 4px;
   padding: 4px;
   background: var(--app-fill);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   align-self: center;
 }
 
 .filterTab {
   padding: 5px 14px;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   border: none;
   background: transparent;
   font-size: var(--app-font-secondary);
@@ -114,7 +114,7 @@
 .panelSection {
   background: color-mix(in srgb, var(--app-surface) 50%, transparent);
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   padding: 16px;
   margin: 16px 16px 0;
 }
@@ -122,7 +122,7 @@
 .panelSectionDashed {
   background: transparent;
   border: 1px dashed var(--app-border-strong);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   padding: 16px;
   margin: 16px;
 }
@@ -180,7 +180,7 @@
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   cursor: pointer;
   transition:
     background-color 0.2s ease,
@@ -346,13 +346,13 @@
   justify-content: center;
   width: 40px;
   height: 40px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent);
   font-size: 24px;
   flex-shrink: 0;
 
   img {
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
     object-fit: cover;
   }
 }
@@ -415,7 +415,7 @@
 .builtinTag {
   color: var(--app-text-tertiary);
   background: var(--app-fill);
-  border-radius: 2px;
+  border-radius: var(--app-radius-sm);
   padding: 0px 4px;
   font-size: var(--app-font-caption);
   font-weight: 500;
@@ -427,7 +427,7 @@
 .customTag {
   color: var(--app-text-tertiary);
   background: var(--app-fill);
-  border-radius: 2px;
+  border-radius: var(--app-radius-sm);
   padding: 0px 4px;
   font-size: var(--app-font-caption);
   font-weight: normal;
@@ -543,7 +543,7 @@
   padding: 0;
 }
 .channelCard {
-  border-radius: 22px;
+  border-radius: var(--app-radius-card);
   overflow: hidden;
 }
 .availableGrid {
@@ -647,7 +647,7 @@
 
 .channelsPage .channelSurface {
   width: 100%;
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
   --reflection-highlight: var(--app-accent-faint);
   --reflection-silver: transparent;
   --reflection-edge: var(--app-accent-border);
@@ -678,7 +678,7 @@
 .builtinTag,
 .customTag {
   margin-left: 0;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   padding: 2px 8px;
 }
 .cardBottomSection {
@@ -706,7 +706,7 @@
 .availableItem {
   min-height: 68px;
   padding: 16px;
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   text-align: start;
   font-family: inherit;
 }

@@ -76,7 +76,7 @@
   margin-bottom: 18px;
   padding: 20px;
   border: 1px solid var(--app-accent-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: linear-gradient(135deg, var(--app-accent-faint), transparent 58%);
 }
 
@@ -172,7 +172,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   border: 1px solid var(--app-border-subtle);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
   overflow: hidden;
 }
@@ -456,7 +456,7 @@
   min-width: 0;
   padding: 20px;
   border: 1px solid var(--app-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--app-fill-faint);
 }
 
@@ -525,7 +525,7 @@
 .memorySourceCard {
   overflow: hidden;
   border: 1px solid var(--app-border);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   background: var(--app-surface);
 
   + .memorySourceCard {
@@ -578,7 +578,7 @@
   }
 
   &:focus-visible {
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     outline: 2px solid var(--app-accent-border);
     outline-offset: 4px;
   }
@@ -591,7 +591,7 @@
   flex: none;
   align-items: center;
   justify-content: center;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-subtle);
   color: var(--app-text-secondary);
   font-size: var(--app-font-title);
@@ -683,7 +683,7 @@
   margin-bottom: 14px;
   padding: 11px 13px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
 
   > div {
@@ -718,7 +718,7 @@
   margin-left: auto;
   padding: 0;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-tertiary);
   cursor: pointer;
@@ -745,7 +745,7 @@
   min-height: 56px;
   padding: 11px 13px;
   border: 1px solid var(--app-border-subtle);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface);
 
   > div:first-child {
@@ -895,7 +895,7 @@
 
   details {
     border: 1px solid var(--app-border-subtle);
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-surface);
   }
 
@@ -947,7 +947,7 @@
 .memoryAutoMemoryHistoryEmpty {
   margin: 0;
   padding: 22px 12px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
   color: var(--app-text-tertiary);
   font-size: var(--app-font-caption);
@@ -963,7 +963,7 @@
   > div {
     padding: 16px;
     border: 1px solid var(--app-accent-border);
-    border-radius: 12px;
+    border-radius: var(--app-radius);
     background: linear-gradient(
       135deg,
       var(--app-accent-faint),
@@ -1007,7 +1007,7 @@
 
 .memoryStatusComponentList {
   border: 1px solid var(--app-border);
-  border-radius: 11px;
+  border-radius: var(--app-radius);
   overflow: hidden;
 }
 
@@ -1050,7 +1050,7 @@
   gap: 9px;
   margin-top: 14px;
   padding: 10px 12px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
 
   > span {
@@ -1215,18 +1215,18 @@
   max-width: 100%;
   padding: 3px;
   border: 1px solid var(--app-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
 
   :global(.ant-segmented-item),
   :global(.qwenpaw-segmented-item) {
-    border-radius: 7px;
+    border-radius: var(--app-radius-sm);
     font-weight: 500;
   }
 
   :global(.ant-segmented-thumb),
   :global(.qwenpaw-segmented-thumb) {
-    border-radius: 7px;
+    border-radius: var(--app-radius-sm);
     box-shadow: var(--app-shadow-sm);
   }
 }
@@ -1243,7 +1243,7 @@
   margin: 0 !important;
   padding: 10px 12px;
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
   font-size: var(--app-font-caption);
   line-height: 1.6;
@@ -1296,7 +1296,7 @@
   align-items: center;
   gap: 11px;
   border: 1px solid var(--app-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-faint);
 }
 

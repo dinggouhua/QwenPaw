@@ -30,7 +30,7 @@
   min-height: 42px;
   padding: 10px 12px;
   border: 1px solid var(--app-error-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-error-bg);
   color: var(--app-error-text);
   font: inherit;
@@ -45,7 +45,7 @@
 .fleet {
   position: relative;
   padding: 24px 28px;
-  border-radius: 18px;
+  border-radius: var(--app-radius-card);
   color: #fff7ee;
   background: #252321;
   overflow: hidden;
@@ -66,7 +66,7 @@
     place-items: center;
     width: 40px;
     height: 40px;
-    border-radius: 9px;
+    border-radius: var(--app-radius-sm);
     background: #ffffff08;
     border: 1px solid #ffffff24;
     color: inherit;
@@ -91,7 +91,7 @@
   font: inherit;
   text-align: left;
   cursor: pointer;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   > span {
     display: block;
     color: #d7b99f;
@@ -125,7 +125,7 @@
   display: flex;
   gap: 4px;
   height: 6px;
-  border-radius: 3px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   margin: 8px 0 12px;
   background: #ffffff1c;
@@ -150,7 +150,7 @@
     padding: 9px 0;
     min-height: 40px;
     border: 0;
-    border-radius: 5px;
+    border-radius: var(--app-radius-sm);
     background: transparent;
     color: #dbc8b7;
     font: inherit;
@@ -189,7 +189,7 @@
 .workspace {
   padding: 22px 24px 12px;
   background: var(--app-surface);
-  border-radius: 18px;
+  border-radius: var(--app-radius-card);
   box-shadow:
     0 0 0 1px var(--app-border),
     0 3px 12px #00000003;
@@ -247,7 +247,7 @@
 }
 .resources {
   padding: 22px 26px 26px;
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   box-shadow: 0 0 0 1px var(--app-border);
 }
@@ -315,7 +315,7 @@
     height: 5px;
     margin-top: 18px;
     border: 0;
-    border-radius: 3px;
+    border-radius: var(--app-radius-sm);
     background: var(--app-fill-subtle);
     overflow: hidden;
     &::-webkit-meter-bar {
@@ -325,7 +325,7 @@
     }
     &::-webkit-meter-optimum-value {
       background: var(--app-accent);
-      border-radius: 3px;
+      border-radius: var(--app-radius-sm);
     }
     &::-moz-meter-bar {
       background: var(--app-accent);
@@ -345,7 +345,7 @@
 }
 .eventList {
   margin-top: 16px;
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   box-shadow: 0 0 0 1px var(--app-border);
   overflow: hidden;
@@ -387,7 +387,7 @@
   place-items: center;
   width: 34px;
   height: 34px;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-bg);
   color: var(--app-text-secondary);
 }
@@ -419,7 +419,7 @@
   padding: 48px 20px;
   margin-top: 16px;
   border: 1px dashed var(--app-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   color: var(--app-text-secondary);
 }
 @media (max-width: 1150px) {

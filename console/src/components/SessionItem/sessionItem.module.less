@@ -30,7 +30,7 @@
   align-items: center;
   gap: 6px;
   padding: 2px 10px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   margin-bottom: 2px;
 
   &:hover {
@@ -77,7 +77,7 @@
   min-width: 0;
   align-items: center;
   gap: 6px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
 
   // Use the positioned row as the click target, including its padding.
   &[role="button"]::before {
@@ -282,7 +282,7 @@
   height: var(--app-hit-desktop);
   padding: 0;
   border: 0;
-  border-radius: 4px;
+  border-radius: var(--app-radius-sm);
   font-size: 14px;
   background: transparent;
   color: var(--app-text-tertiary);

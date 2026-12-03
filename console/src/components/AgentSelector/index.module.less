@@ -6,7 +6,7 @@
   padding: 8px 12px;
   background: var(--app-surface);
   border: 1px solid var(--app-border-subtle);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   box-sizing: border-box;
   width: 100%;
   transition:
@@ -29,7 +29,7 @@
   justify-content: center;
   background: var(--app-fill-subtle);
   border: 1px solid var(--app-border);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent);
   cursor: pointer;
   padding: 0;
@@ -63,7 +63,7 @@
   padding: 2px 6px 6px;
   background: var(--app-surface);
   border: 1px solid var(--app-border-subtle);
-  border-radius: 12px;
+  border-radius: var(--app-radius);
   box-shadow: var(--app-shadow-md);
   overscroll-behavior-y: contain;
 }
@@ -90,7 +90,7 @@
 }
 
 .collapsedAgentRow {
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 
   &:hover,
   &:focus-within {
@@ -260,7 +260,7 @@
   :global {
     .qwenpaw-select-item {
       padding: 0 !important;
-      border-radius: 8px;
+      border-radius: var(--app-radius-sm);
       margin: 3px 6px;
       transition:
         background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
@@ -292,7 +292,7 @@
 
     .ant-select-item {
       padding: 0 !important;
-      border-radius: 8px;
+      border-radius: var(--app-radius-sm);
       margin: 3px 6px;
       transition:
         background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
@@ -356,7 +356,7 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   outline: none;
   transform-origin: center;
   transition:
@@ -410,7 +410,7 @@
   color: var(--app-text-secondary);
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   cursor: pointer;
   transition:
     color 0.18s ease,
@@ -470,7 +470,7 @@
   color: var(--app-text-secondary);
   background: transparent;
   border: none;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -499,7 +499,7 @@
 }
 
 .disabledAgentRow {
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
 
   &:hover,
   &:focus-within {
@@ -516,7 +516,7 @@
   justify-content: center;
   background: var(--app-accent-faint);
   border: 1px solid var(--app-accent-soft);
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   color: var(--app-accent);
   transition:
     background-color 0.2s ease,
@@ -658,7 +658,7 @@
   margin: 0;
   background: transparent;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   .agentSelector {
     width: 100%;
   }

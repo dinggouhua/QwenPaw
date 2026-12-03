@@ -69,7 +69,7 @@
   flex-shrink: 0;
   padding: 4px 12px;
   border: 1px solid var(--app-border);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
   color: var(--app-text-secondary);
   font: inherit;
@@ -196,7 +196,7 @@
 /* ─── Browse hint (search-only sources) ──────────────────────────────────── */
 .browseHint {
   padding: 8px 12px;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-info-bg);
   border: 1px solid var(--app-info-border);
   color: var(--app-info-text);
@@ -208,7 +208,7 @@
   background: var(--app-error-bg);
   border: 1px solid var(--app-error-border);
   color: var(--app-error-text);
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   padding: 8px 12px;
   font-size: 13px;
 }
@@ -252,7 +252,7 @@
   width: 320px;
   max-height: 400px;
   border: 1px solid var(--app-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-raised);
   box-shadow: var(--app-shadow-md);
   display: flex;

@@ -5,7 +5,7 @@
   align-items: center;
   gap: 6px;
   border: 1px solid var(--app-border);
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: color-mix(in srgb, var(--app-surface) 92%, transparent);
   color: var(--app-text-secondary);
   font-size: var(--app-font-caption);
@@ -87,7 +87,7 @@
 .modePopover :global(.ant-popover-inner) {
   padding: 0;
   border: 1px solid var(--app-border);
-  border-radius: 14px;
+  border-radius: var(--app-radius-card);
   box-shadow: var(--ant-box-shadow-secondary);
   overflow: hidden;
 }
@@ -132,7 +132,7 @@
   flex: 0 0 auto;
   place-items: center;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-tertiary);
   cursor: pointer;
@@ -175,7 +175,7 @@
   gap: 10px;
   padding: 8px;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-tertiary);
   text-align: left;
@@ -202,7 +202,7 @@
   height: var(--app-icon-button);
   flex: 0 0 auto;
   place-items: center;
-  border-radius: 9px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-fill-subtle);
   color: var(--app-text-secondary);
 

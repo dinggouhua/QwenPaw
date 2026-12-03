@@ -59,7 +59,7 @@
 
   > button {
     min-height: 40px;
-    border-radius: 10px;
+    border-radius: var(--app-radius-sm);
   }
 }
 
@@ -96,7 +96,7 @@
   min-width: 0;
   padding: 16px;
   border: 1px solid var(--app-border);
-  border-radius: 16px;
+  border-radius: var(--app-radius-card);
   background: var(--app-surface);
 }
 
@@ -113,7 +113,7 @@
   flex: none;
   width: 36px;
   height: 36px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: var(--app-surface-subtle);
   color: var(--app-text-secondary);
 }
@@ -164,7 +164,7 @@
   height: 40px;
   padding: 0;
   border: 0;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   color: var(--app-text-secondary);
   cursor: pointer;
@@ -192,7 +192,7 @@
   justify-content: center;
   gap: 8px;
   min-height: 40px;
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   font-size: 0.8125rem;
   color: var(--app-text-secondary);
   background: transparent;
@@ -314,7 +314,7 @@
 }
 
 .rowActions > .toggleButton {
-  border-radius: 20px;
+  border-radius: var(--app-radius-card);
 }
 
 @media (max-width: 768px) {

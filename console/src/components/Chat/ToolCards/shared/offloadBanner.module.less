@@ -9,7 +9,7 @@
   box-sizing: border-box;
   background: var(--app-surface-raised);
   border: 1px solid var(--app-warning-border);
-  border-radius: 10px;
+  border-radius: var(--app-radius-sm);
   overflow: hidden;
   animation: bannerIn 0.3s cubic-bezier(0.34, 1.3, 0.64, 1);
 }
@@ -231,7 +231,7 @@
   min-width: 0;
   min-height: max(36px, calc(36px * var(--app-font-scale)));
   padding: 6px 8px;
-  border-radius: 7px;
+  border-radius: var(--app-radius-sm);
   border: 1px solid var(--app-border);
   background: var(--app-surface);
   cursor: pointer;
@@ -360,7 +360,7 @@
   width: 26px;
   height: 26px;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--app-radius-sm);
   background: transparent;
   cursor: pointer;
   display: inline-flex;

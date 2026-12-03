@@ -162,7 +162,7 @@
   :global(.qwenpaw-segmented) {
     background: var(--app-fill-faint);
     border: 1px solid var(--app-border-subtle);
-    border-radius: 12px;
+    border-radius: var(--app-radius);
     padding: 4px;
     color: var(--app-text-secondary);
   }
@@ -173,7 +173,7 @@
     background: var(--app-accent-soft);
     color: var(--app-accent-text);
     box-shadow: none;
-    border-radius: 8px;
+    border-radius: var(--app-radius-sm);
   }
 }
 
@@ -183,11 +183,11 @@
   padding-top: 4px;
 }
 .tableCard {
-  border-radius: 22px;
+  border-radius: var(--app-radius-card);
   overflow: auto;
 }
 .chartCard {
-  border-radius: 22px;
+  border-radius: var(--app-radius-card);
 }
 .toolbar {
   gap: 12px;
