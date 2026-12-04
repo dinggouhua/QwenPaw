@@ -116,7 +116,11 @@
     "configure": "配置",
     "all": "全部",
     "decrease": "减少",
-    "increase": "增加"
+    "increase": "增加",
+    "noData": "暂无应用",
+    "restore": "还原",
+    "unknown": "未知",
+    "next": "下一步"
   },
   "desktop": {
     "update": {
@@ -341,7 +345,8 @@
     "debug": "调试",
     "plugins": "插件",
     "backups": "备份",
-    "pluginManager": "插件管理"
+    "pluginManager": "插件管理",
+    "pawapps": "Paw 应用"
   },
   "os": {
     "console": "控制台",
@@ -411,7 +416,10 @@
     "uninstalledApp": "已卸载",
     "update": "更新",
     "wallpaper": "壁纸",
-    "windows": "个窗口"
+    "windows": "个窗口",
+    "dock": "程序坞",
+    "minimize": "最小化",
+    "zoom": "缩放"
   },
   "sidebar": {
     "avatarLoadFailed": "头像加载失败，请重试",
@@ -609,7 +617,11 @@
     },
     "themeTransferHint": "把当前主题导出为 .zip 备份，或从文件导入。",
     "themeExport": "导出",
-    "themeImport": "导入"
+    "themeImport": "导入",
+    "themeExported": "主题已导出",
+    "themeExportFailed": "主题导出失败",
+    "themeImported": "主题已导入",
+    "themeImportFailed": "该文件不是有效的 QwenPaw 主题包"
   },
   "debug": {
     "title": "调试",
@@ -4439,6 +4451,10 @@
       "cache": "缓存",
       "context": "上下文",
       "estimatedHint": "上游未返回完整用量，数值为估算"
+    },
+    "historyNavigationFailed": "未能定位到该消息",
+    "backgroundTasks": {
+      "cancelFailed": "取消后台任务失败"
     }
   },
   "security": {
@@ -5600,7 +5616,8 @@
     "strictModeHint": "严格模式下无法总是允许",
     "approveExact": "仅本次",
     "approvalScope": "批准范围",
-    "details": "详细信息"
+    "details": "详细信息",
+    "alwaysAllowDisabledHint": "此应用不支持「始终允许」"
   },
   "pluginManager": {
     "dependencyErrors": {
@@ -6661,5 +6678,14 @@
   "authorBadges": {
     "official": "平台官方",
     "resourceMaintainer": "资源维护者"
+  },
+  "chat.backgroundTasks": {
+    "cancelFailed": "取消后台任务失败"
+  },
+  "pawapps": {
+    "noApps": "还没有安装 Paw 应用。把应用放到 ~/.copaw/apps/ 后即可在这里打开。",
+    "openInNewTab": "在新标签页打开",
+    "noUI": "该应用没有前端界面",
+    "selectApp": "选择一个应用查看"
   }
 }

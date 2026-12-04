@@ -116,7 +116,11 @@
     "configure": "Configure",
     "all": "All",
     "decrease": "Decrease",
-    "increase": "Increase"
+    "increase": "Increase",
+    "noData": "No apps",
+    "restore": "Restore",
+    "unknown": "Unknown",
+    "next": "Next"
   },
   "desktop": {
     "update": {
@@ -341,7 +345,8 @@
     "debug": "Debug",
     "plugins": "Plugins",
     "backups": "Backups",
-    "pluginManager": "Plugin Manager"
+    "pluginManager": "Plugin Manager",
+    "pawapps": "PawApps"
   },
   "os": {
     "console": "Console",
@@ -411,7 +416,10 @@
     "uninstalledApp": "Uninstalled",
     "update": "Update",
     "wallpaper": "Wallpaper",
-    "windows": "windows"
+    "windows": "windows",
+    "dock": "Dock",
+    "minimize": "Minimize",
+    "zoom": "Zoom"
   },
   "sidebar": {
     "avatarLoadFailed": "Could not load avatars. Please retry.",
@@ -609,7 +617,11 @@
     },
     "themeTransferHint": "Share this theme as a .zip, or import one.",
     "themeExport": "Export",
-    "themeImport": "Import"
+    "themeImport": "Import",
+    "themeExported": "Theme exported",
+    "themeExportFailed": "Could not export this theme",
+    "themeImported": "Theme imported",
+    "themeImportFailed": "That file is not a valid QwenPaw theme bundle"
   },
   "debug": {
     "title": "Debug",
@@ -4610,6 +4622,10 @@
       "cache": "cache",
       "context": "context",
       "estimatedHint": "estimated; upstream did not report full usage"
+    },
+    "historyNavigationFailed": "Failed to locate message",
+    "backgroundTasks": {
+      "cancelFailed": "Failed to cancel background task"
     }
   },
   "security": {
@@ -5584,7 +5600,8 @@
     "strictModeHint": "Always allow is unavailable in strict mode",
     "approveExact": "Just Once",
     "approvalScope": "Approval scope",
-    "details": "Details"
+    "details": "Details",
+    "alwaysAllowDisabledHint": "Always allow is unavailable for this app"
   },
   "pluginManager": {
     "dependencyErrors": {
@@ -6645,5 +6662,14 @@
   "authorBadges": {
     "official": "Platform Official",
     "resourceMaintainer": "Resource Maintainer"
+  },
+  "chat.backgroundTasks": {
+    "cancelFailed": "Failed to cancel background task"
+  },
+  "pawapps": {
+    "noApps": "No PawApps installed. Install apps to ~/.copaw/apps/",
+    "openInNewTab": "Open in new tab",
+    "noUI": "This app has no frontend UI",
+    "selectApp": "Select an app to view"
   }
 }
