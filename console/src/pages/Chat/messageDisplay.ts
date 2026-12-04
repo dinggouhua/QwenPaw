@@ -26,7 +26,11 @@ export function getResponseMessageDisplayMode(
 function isAlwaysVisible(message: IAgentScopeRuntimeMessage): boolean {
   return (
     message.type === AgentScopeRuntimeMessageType.MCP_APPROVAL_REQUEST ||
-    message.type === AgentScopeRuntimeMessageType.ERROR
+    message.type === AgentScopeRuntimeMessageType.ERROR ||
+    (message.type === AgentScopeRuntimeMessageType.MESSAGE &&
+      message.content.some(
+        (part) => part.type === AgentScopeRuntimeContentType.FILE,
+      ))
   );
 }
 

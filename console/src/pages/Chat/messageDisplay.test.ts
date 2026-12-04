@@ -145,6 +145,21 @@ describe("message display mode", () => {
     ).toEqual(["mixed-media"]);
   });
 
+  it("keeps an attachment visible before the final answer", () => {
+    const attachment = message(
+      "attachment",
+      AgentScopeRuntimeMessageType.MESSAGE,
+      undefined,
+      [{ type: "file", file_url: "/files/report.csv" }],
+    );
+    const answer = message("answer", AgentScopeRuntimeMessageType.MESSAGE);
+
+    expect(groupResponseMessages([attachment, answer], "result-only")).toEqual([
+      { kind: "message", message: attachment },
+      { kind: "message", message: answer },
+    ]);
+  });
+
   it("derives the display mode only from the response SSE status", () => {
     expect(
       getResponseMessageDisplayMode(AgentScopeRuntimeRunStatus.Created),
