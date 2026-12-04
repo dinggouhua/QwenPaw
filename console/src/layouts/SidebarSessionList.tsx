@@ -4,6 +4,7 @@ import React, {
   useMemo,
   useRef,
   useState,
+  useSyncExternalStore,
 } from "react";
 import { Input, Modal, Spin, Tooltip } from "antd";
 import type { InputRef } from "antd";
@@ -62,6 +63,11 @@ import type { ChatGroup } from "../api/types/chat";
 import { useAppMessage } from "../hooks/useAppMessage";
 import { useSessionAttention } from "../hooks/useSessionAttention";
 import { useAgentStore } from "../stores/agentStore";
+import {
+  getUiDensity,
+  subscribeUiDensity,
+  type UiDensity,
+} from "../utils/uiDensityPreference";
 import styles from "./sidebarSessionList.module.less";
 
 /**
@@ -72,6 +78,12 @@ import styles from "./sidebarSessionList.module.less";
  * hover/active backgrounds touch.
  */
 const SESSION_ROW_HEIGHT = 38;
+/** Row height per density preference; the CSS mirrors this via --session-item-height. */
+const SESSION_ROW_HEIGHT_BY_DENSITY: Record<UiDensity, number> = {
+  compact: 32,
+  default: SESSION_ROW_HEIGHT,
+  comfortable: 46,
+};
 const GROUP_HEADER_HEIGHT = 36;
 // Source chips have 8px top / 2px bottom margins around their 32px height.
 const SOURCE_GROUP_HEADER_HEIGHT = 42;
@@ -713,11 +725,14 @@ export default function SidebarSessionList({
     return rows;
   }, [sections]);
 
+  const density = useSyncExternalStore(subscribeUiDensity, getUiDensity);
+  const sessionRowHeight = SESSION_ROW_HEIGHT_BY_DENSITY[density];
+
   /** Row height calculator for VariableSizeList */
   const getRowHeight = useCallback(
     (index: number) => {
       const row = flatRows[index];
-      if (!row) return SESSION_ROW_HEIGHT;
+      if (!row) return sessionRowHeight;
       if (row.kind === "groupHeader") {
         return row.group.kind === "cron" || row.group.kind === "subagents"
           ? SOURCE_GROUP_HEADER_HEIGHT
@@ -725,9 +740,9 @@ export default function SidebarSessionList({
       }
       return row.kind === "dateHeader"
         ? DATE_HEADER_HEIGHT
-        : SESSION_ROW_HEIGHT;
+        : sessionRowHeight;
     },
-    [flatRows],
+    [flatRows, sessionRowHeight],
   );
 
   /** Height of the virtual list container */
@@ -976,7 +991,15 @@ export default function SidebarSessionList({
 
       {/* Session list */}
       {!historyCollapsed && (
-        <div className={styles.scroll} ref={listWrapperRef}>
+        <div
+          className={styles.scroll}
+          ref={listWrapperRef}
+          style={
+            {
+              "--session-item-height": `${sessionRowHeight - 2}px`,
+            } as React.CSSProperties
+          }
+        >
           {loading && sortedSessions.length === 0 && (
             <div className={styles.loadingState}>
               <Spin size="small" />
