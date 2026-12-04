@@ -7,7 +7,8 @@ import { agentsApi } from "../../api/modules/agents";
 import FilesDrawer from "./FilesDrawer";
 import { workspaceApi } from "../../api/modules/workspace";
 import type { FileTarget } from "./types";
-import { useReducer } from "react";
+import { useEffect, useReducer } from "react";
+import ResponseArtifactList from "./ResponseArtifactList";
 import { filesDrawerReducer } from "./filesDrawerState";
 
 const clipboardMocks = vi.hoisted(() => ({
@@ -149,6 +150,68 @@ describe("FilesDrawer", () => {
       expect(trigger).not.toHaveFocus();
     },
   );
+
+  it("previews an artifact and restores focus on close", async () => {
+    function ArtifactHarness() {
+      const [state, dispatch] = useReducer(filesDrawerReducer, {
+        kind: "closed",
+      });
+      useEffect(() => {
+        const onPreview = (event: Event) =>
+          dispatch({
+            type: "OPEN_PREVIEW",
+            ...(
+              event as CustomEvent<{ target: FileTarget; trigger: HTMLElement }>
+            ).detail,
+          });
+        window.addEventListener("qwenpaw:open-file-preview", onPreview);
+        return () =>
+          window.removeEventListener("qwenpaw:open-file-preview", onPreview);
+      }, []);
+      return (
+        <>
+          <ResponseArtifactList
+            messages={[
+              {
+                id: "write-result",
+                type: "tool_call_output",
+                status: "completed",
+                content: [
+                  {
+                    data: {
+                      name: "write_file",
+                      arguments: JSON.stringify({ file_path: "hello.txt" }),
+                    },
+                  },
+                  { data: { state: "success" } },
+                ],
+              },
+            ]}
+          />
+          {state.kind !== "closed" && (
+            <FilesDrawer
+              state={state}
+              dispatch={dispatch}
+              scope={{
+                kind: "session",
+                agentId: "default",
+                sessionId: "session-1",
+              }}
+            />
+          )}
+        </>
+      );
+    }
+    const user = userEvent.setup();
+    renderWithProviders(<ArtifactHarness />);
+    const trigger = screen.getByRole("button", { name: "hello.txt hello.txt" });
+    await user.click(trigger);
+    expect(await screen.findByRole("region")).toHaveTextContent("hello.txt");
+    await screen.findByRole("button", { name: "common.copy" });
+    await user.keyboard("{Escape}");
+    await waitFor(() => expect(trigger).toHaveFocus());
+    expect(screen.queryByRole("region")).not.toBeInTheDocument();
+  });
 
   it("cycles fullscreen focus and restores the trigger on close", async () => {
     vi.spyOn(HTMLElement.prototype, "getClientRects").mockReturnValue([
