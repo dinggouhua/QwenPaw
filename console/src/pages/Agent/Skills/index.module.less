@@ -38,8 +38,6 @@
   --skills-warm-outline: var(--app-accent-border);
   --skills-selected-ring: 0 0 0 1px var(--app-accent-ring);
 
-  --skills-empty-from: var(--app-surface);
-  --skills-empty-to: var(--app-surface-subtle);
   --skills-panel-bg: var(--app-surface);
   --skills-panel-border: var(--app-border);
   --skills-panel-dashed-border: var(--app-border-subtle);
@@ -603,25 +601,6 @@
     border-color: var(--skills-danger-hover-border) !important;
   }
 }
-
-.emptyState {
-  margin: 24px;
-  padding: 32px;
-  border: 1px solid var(--app-border);
-  border-radius: var(--app-radius-card);
-  background: radial-gradient(
-      circle at top left,
-      var(--app-accent-soft),
-      transparent 34%
-    ),
-    linear-gradient(
-      180deg,
-      var(--skills-empty-from) 0%,
-      var(--skills-empty-to) 100%
-    );
-  text-align: center;
-}
-
 .loadError {
   padding: 32px 24px;
 
@@ -631,67 +610,6 @@
     margin-inline: auto;
   }
 }
-
-.emptyStateCompact {
-  margin-block: 16px;
-  padding-block: 24px;
-
-  .emptyStateBadge {
-    margin-bottom: 8px;
-  }
-
-  .emptyStateTitle {
-    margin-bottom: 6px;
-    font-size: var(--app-font-title);
-  }
-
-  .emptyStateText {
-    max-width: 720px;
-    font-size: var(--app-font-body);
-    line-height: 1.55;
-  }
-
-  .emptyStateActions {
-    margin-top: 16px;
-  }
-}
-
-.emptyStateBadge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 12px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: var(--app-accent-soft);
-  color: var(--app-accent-text);
-  font-size: var(--app-font-caption);
-  font-weight: 600;
-}
-
-.emptyStateTitle {
-  margin: 0 0 10px;
-  font-size: var(--app-font-title);
-  font-weight: 600;
-  color: var(--app-text);
-}
-
-.emptyStateText {
-  max-width: 640px;
-  margin: 0 auto;
-  color: var(--app-text-secondary);
-  font-size: var(--app-font-body);
-  line-height: 1.65;
-}
-
-.emptyStateActions {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 24px;
-  flex-wrap: wrap;
-}
-
 @media (max-width: 768px) {
   .skillsPage :global(.ant-btn),
   .skillsPage :global(.qwenpaw-btn) {
@@ -793,18 +711,6 @@
 
   .descriptionContent {
     min-height: 50px;
-  }
-
-  .emptyState {
-    padding: 28px 20px;
-  }
-
-  .emptyStateTitle {
-    font-size: var(--app-font-title);
-  }
-
-  .emptyStateText {
-    font-size: var(--app-font-body);
   }
 }
 
@@ -1641,8 +1547,6 @@
   --skills-warm-outline: var(--app-accent-border);
   --skills-selected-ring: 0 0 0 1px var(--app-accent-border);
 
-  --skills-empty-from: #17191f;
-  --skills-empty-to: #111318;
   --skills-panel-bg: rgba(255, 255, 255, 0.03);
   --skills-panel-border: rgba(255, 255, 255, 0.06);
   --skills-panel-dashed-border: rgba(255, 255, 255, 0.1);
