@@ -669,7 +669,7 @@
   padding: 0 10px;
   border: none;
   background: transparent;
-  color: #fff;
+  color: var(--app-text-inverse);
   cursor: pointer;
   transition:
     background-color 0.2s ease,
@@ -689,7 +689,7 @@
   }
 
   &:first-child {
-    border-radius: 18px 0 0 18px;
+    border-radius: var(--app-radius-card) 0 0 var(--app-radius-card);
   }
 
   &:last-child {
@@ -703,7 +703,7 @@
     padding: 0 8px;
 
     &:first-child {
-      border-radius: 22px 0 0 22px;
+      border-radius: var(--app-radius-panel) 0 0 var(--app-radius-panel);
     }
 
     &:last-child {
@@ -732,7 +732,7 @@
     width: 3px;
     height: 3px;
     border-radius: 50%;
-    background: #fff;
+    background: var(--app-surface);
     display: block;
   }
 

@@ -29,7 +29,7 @@
 
 .previewLabel {
   font-size: 12px;
-  color: #666;
+  color: var(--app-text-secondary);
   white-space: nowrap;
 }
 
@@ -38,7 +38,7 @@
   min-height: 300px;
   max-height: 300px;
   overflow: auto;
-  border: 1px solid #d9d9d9;
+  border: 1px solid var(--app-border);
   border-radius: var(--app-radius-sm);
   background-color: var(--app-surface);
   color: var(--app-text);
@@ -102,12 +102,12 @@
       }
 
       th {
-        background: #f6f8fa;
+        background: var(--app-surface-sunken);
         font-weight: 600;
       }
 
       tr:nth-child(2n) {
-        background: #f6f8fa;
+        background: var(--app-surface-sunken);
       }
     }
   }
@@ -127,6 +127,6 @@
   min-height: min(240px, 100%);
   max-height: 100%;
   padding: 12px;
-  border: 1px solid #d9d9d9;
+  border: 1px solid var(--app-border);
   border-radius: var(--app-radius-sm);
 }

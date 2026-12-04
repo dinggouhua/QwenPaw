@@ -10,10 +10,10 @@
   gap: 8px;
   min-height: 40px;
   padding: 8px 12px;
-  border: 1px solid var(--app-border, #e5e5e7);
+  border: 1px solid var(--app-border);
   border-radius: var(--app-radius);
   background: var(--app-surface-raised);
-  color: var(--app-text-secondary, #6e6e73);
+  color: var(--app-text-secondary);
   font: inherit;
   font-size: var(--app-font-secondary);
   cursor: pointer;
@@ -21,7 +21,7 @@
     border-color 120ms,
     background-color 120ms;
   &[data-supported="true"] {
-    color: var(--app-text, #1d1d1f);
+    color: var(--app-text);
   }
   &:hover {
     border-color: var(--app-accent);
@@ -36,7 +36,7 @@
 }
 .auto {
   font-size: calc(11px * var(--app-font-scale));
-  color: var(--app-text-secondary, #86868b);
+  color: var(--app-text-secondary);
 }
 .editor {
   width: min(280px, calc(100vw - 64px));
