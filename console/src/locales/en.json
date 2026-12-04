@@ -599,7 +599,17 @@
     "availableEntries": "Available entries",
     "allAdded": "All added",
     "sidebarEditHelp": "Drag the handle to reorder. With a keyboard, press Space to pick up, arrow keys to move, and Space to drop. Use + or − to add or remove entries. Changes save automatically.",
-    "fixedEntry": "Always visible"
+    "fixedEntry": "Always visible",
+    "uiDensity": "Density",
+    "uiDensityHint": "Adjust the height of list and navigation rows.",
+    "density": {
+      "compact": "Compact",
+      "default": "Default",
+      "comfortable": "Comfortable"
+    },
+    "themeTransferHint": "Share this theme as a .zip, or import one.",
+    "themeExport": "Export",
+    "themeImport": "Import"
   },
   "debug": {
     "title": "Debug",

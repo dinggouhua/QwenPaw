@@ -599,7 +599,17 @@
     "availableEntries": "可用入口",
     "allAdded": "已全部添加",
     "sidebarEditHelp": "拖动手柄调整顺序；键盘按空格选中、方向键移动，再按空格放下。使用加减按钮添加或移除入口，修改会自动保存。",
-    "fixedEntry": "始终显示"
+    "fixedEntry": "始终显示",
+    "uiDensity": "界面密度",
+    "uiDensityHint": "调整列表和导航行的高度。",
+    "density": {
+      "compact": "紧凑",
+      "default": "默认",
+      "comfortable": "宽松"
+    },
+    "themeTransferHint": "把当前主题导出为 .zip 备份，或从文件导入。",
+    "themeExport": "导出",
+    "themeImport": "导入"
   },
   "debug": {
     "title": "调试",
