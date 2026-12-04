@@ -479,7 +479,7 @@ describe("merged host bubbles behavior", () => {
     expect(reasoning).toBeInTheDocument();
     expect(reasoning.parentElement?.className).toContain("reasoningStep");
     expect(screen.getByText("tool content")).toBeInTheDocument();
-    expect(screen.queryByTestId("steps")).not.toBeInTheDocument();
+    expect(screen.getByTestId("steps")).toHaveAttribute("data-open", "true");
     await act(async () => {
       setShowThinkingPreference(false);
     });

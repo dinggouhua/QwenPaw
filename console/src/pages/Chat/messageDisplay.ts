@@ -6,6 +6,8 @@ import {
 } from "@agentscope-ai/chat/lib/AgentScopeRuntimeWebUI/core/AgentScopeRuntime/types";
 import type { AssistantMessageDisplayPreference } from "../../utils/chatDisplayPreference";
 
+import { isToolLikeResponseMessageType } from "./responseMessageTypes";
+
 export type ResponseMessageDisplayMode = "all" | "text-only" | "result-only";
 
 export function getResponseMessageDisplayMode(
@@ -157,14 +159,6 @@ export function groupResponseMessages(
     (message) => !isEmptyTextMessage(message),
   );
 
-  if (mode === "all") {
-    return displayMessages
-      .filter(
-        (message) => message.type !== AgentScopeRuntimeMessageType.HEARTBEAT,
-      )
-      .map((message) => ({ kind: "message", message }));
-  }
-
   let lastMessageIndex = -1;
   if (mode === "result-only") {
     for (let index = displayMessages.length - 1; index >= 0; index -= 1) {
@@ -189,6 +183,7 @@ export function groupResponseMessages(
     if (message.type === AgentScopeRuntimeMessageType.HEARTBEAT) return;
     const visible =
       isAlwaysVisible(message) ||
+      (mode === "all" && !isToolLikeResponseMessageType(message.type)) ||
       (mode === "text-only" &&
         message.type === AgentScopeRuntimeMessageType.MESSAGE) ||
       (mode === "result-only" && index === lastMessageIndex);

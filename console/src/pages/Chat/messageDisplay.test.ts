@@ -109,7 +109,7 @@ describe("message display mode", () => {
       groupResponseMessages(messages, "all").map((block) =>
         block.kind === "message" ? block.message.id : "steps",
       ),
-    ).toEqual(["answer", "call", "call-output"]);
+    ).toEqual(["answer", "steps"]);
     expect(
       groupResponseMessages(messages, "text-only").flatMap((block) =>
         block.kind === "message" ? [block.message.id] : [],
@@ -199,20 +199,24 @@ describe("message display mode", () => {
     ).toBe("text-only");
   });
 
-  it("shows every non-heartbeat message in expanded mode", () => {
+  it("groups expanded tools in place without using heartbeats as boundaries", () => {
     const messages = [
       message("reasoning", AgentScopeRuntimeMessageType.REASONING),
       message("first", AgentScopeRuntimeMessageType.MESSAGE),
       message("tool", AgentScopeRuntimeMessageType.TOOL_CALL),
       message("heartbeat", AgentScopeRuntimeMessageType.HEARTBEAT),
+      message("mcp", AgentScopeRuntimeMessageType.MCP_CALL_OUTPUT),
       message("last", AgentScopeRuntimeMessageType.MESSAGE),
+      message("later-tool", AgentScopeRuntimeMessageType.TOOL_CALL),
     ];
 
     expect(
       groupResponseMessages(messages, "all").map((block) =>
-        block.kind === "message" ? block.message.id : "steps",
+        block.kind === "message"
+          ? block.message.id
+          : block.messages.map((item) => item.id),
       ),
-    ).toEqual(["reasoning", "first", "tool", "last"]);
+    ).toEqual(["reasoning", "first", ["tool", "mcp"], "last", ["later-tool"]]);
   });
 
   it("remounts collapsed steps when streaming enters the result phase", () => {

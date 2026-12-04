@@ -425,9 +425,10 @@ function DefaultHostResponseCard({
     [data.output],
   );
   const turnUsageSnapshot = useMemo(
-    () => extractTurnUsageFromOutputMessages(
-      (data.output ?? []) as unknown as { metadata?: unknown }[],
-    ),
+    () =>
+      extractTurnUsageFromOutputMessages(
+        (data.output ?? []) as unknown as { metadata?: unknown }[],
+      ),
     [data.output],
   );
   const canceledWithoutReply =
@@ -457,7 +458,7 @@ function DefaultHostResponseCard({
   );
   const activeStepBlockIndex = findActiveStepBlockIndex(messageBlocks);
   const statusStepBlockIndex =
-    messageDisplayMode === "text-only"
+    messageDisplayMode !== "result-only"
       ? activeStepBlockIndex
       : findLastStepBlockIndex(messageBlocks);
 
@@ -535,7 +536,9 @@ function DefaultHostResponseCard({
               title={t(presentation.titleKey, {
                 count: stepCount,
               })}
-              defaultOpen={presentation.defaultOpen}
+              defaultOpen={
+                messageDisplayMode === "all" || presentation.defaultOpen
+              }
               renderChildren={() => (
                 <ResponseWindow
                   items={block.messages}
