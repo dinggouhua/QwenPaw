@@ -21,7 +21,8 @@
     "preview:test": "vite preview --mode test",
     "test": "vitest",
     "test:run": "node --max-old-space-size=4096 ./node_modules/vitest/vitest.mjs run",
-    "test:coverage": "node --max-old-space-size=4096 ./node_modules/vitest/vitest.mjs run --coverage"
+    "test:coverage": "node --max-old-space-size=4096 ./node_modules/vitest/vitest.mjs run --coverage",
+    "lint:tokens:gate": "node scripts/check-style-tokens.mjs --max=478"
   },
   "dependencies": {
     "@agentscope-ai/chat": "^1.2.0-beta.1792133067831",
